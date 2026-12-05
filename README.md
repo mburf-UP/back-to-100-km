@@ -32,7 +32,7 @@ Just the goal, in your own words. The planner asks the rest, a question or two a
 |---|---|
 | `identity.md` | Who the planner is, who it's for, and what it won't do |
 | `rules.md` | What it asks before planning, how it decides and sets dates, unrealistic targets, missed weeks, pain and crashes, when to see a professional, check-ins |
-| `examples.md` | Two riders with the same goal and date who get different plans, and a missed week |
+| `examples.md` | Two riders with the same goal and date who get different plans (one with no 100 km date yet), and a missed week |
 | `reference/comeback-timeline.md` | Cycling UK's 10-week ladder to 100 km, how a returning rider joins it, and what "unrealistic" looks like |
 | `reference/outdoor-milestones.md` | What indoor riding doesn't prove, and the bail-out plan for long rides |
 | `reference/why-comebacks-stall.md` | When people drop off, what helps, and what to do on a bad day |

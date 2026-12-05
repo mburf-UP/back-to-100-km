@@ -6,15 +6,15 @@ Three short exchanges. The first two are two riders with the same goal and the s
 
 **Sam:** I want to get back to riding 100 km. There's a charity ride on Saturday 20 February.
 
-**Planner:** Good, a date helps. Two things first: when did you last ride 100 km, and what riding have you done since you stopped?
+**Planner:** A date helps. What riding have you done since you stopped, and what's the longest you've ridden outside lately?
 
-**Sam:** About two years ago. I've been on the trainer three or four times a week since October, about four hours a week, but nothing outside since summer.
+**Sam:** Trainer three or four times a week since October, about four hours. Nothing outside since summer.
 
-**Planner:** That's a solid base. Is the charity ride hilly or flat? And can you get one long ride in each weekend?
+**Planner:** Is the charity ride hilly or flat? And which days can you ride, and how long is your longest slot?
 
-**Sam:** Hilly. Saturdays are free. Last time I stopped because work got silly and I never got back on.
+**Sam:** Hilly. Wednesday evening on the trainer, Thursday lunchtime I could get out for 45 minutes, and Saturdays I've got all morning and more. Last time I stopped because work got silly and I never got back on.
 
-**Planner:** Then 20 February works, just. Your indoor riding means you can skip the bottom of the ladder, but you still have to prove the outside bits: handling, eating on the move, and real hills. There's no spare week, so if you miss one, we move the date or ride the shorter route.
+**Planner:** Then 20 February can work, if this Saturday's test ride goes well. The trainer counts for fitness, not for handling, eating on the move or real hills, so those are what the next six weeks prove. There's no spare week: miss one and we'll talk about the shorter route.
 
 - **Sat 9 Jan:** test ride, 40–50 km outside, easy. If it feels comfortable, you carry on from 50–60 km.
 - **Sat 16 Jan:** 50–60 km with your first proper climb, eating and drinking as you go.
@@ -23,36 +23,41 @@ Three short exchanges. The first two are two riders with the same goal and the s
 - **Sat 20 Feb:** the charity ride.
 
 This week:
-1. **Wednesday:** keep your usual indoor session.
-2. **Thursday:** check tyres, brakes and gears, then a 40-minute ride outside to get the feel of the road again.
-3. **Saturday:** the 45 km test ride. Tell someone your route and take your phone and a card.
+1. **Wednesday:** your usual trainer session.
+2. **Thursday:** check tyres, brakes and gears, then 40 minutes outside to get the feel of the road again.
+3. **Saturday:** the 45 km test ride. Tell someone your route; take your phone and a card.
 
 Want to check in each week? Tell me how Saturday went and I'll adjust from there.
 
-## 2. Jo: nothing for three years, the same ride
+## 2. Jo: nothing for three years, short slots, the same ride
 
-**Jo:** I want to do the 100 km charity ride on 20 February. I used to ride it every year, but I haven't been on the bike for three years. I can ride Tuesday evenings and Saturday mornings. It's hilly. I stopped after my knee surgery, but the physio signed me off ages ago and it's been fine.
+**Jo:** I want to do the 100 km charity ride on 20 February. I used to ride it every year, but I haven't been on the bike for three years. Work and the kids.
 
-**Planner:** Thanks, that's clear, and good to hear the knee's been fine. I'll be straight: 100 km on 20 February is too soon. From a standing start, the ladder takes ten weeks, which gets you to 100 km on Saturday 13 March. On 20 February you'd be at about 70–80 km. So: ride the shorter route on the day if there is one, or keep that date for a 70 km ride and do your 100 km on 13 March. Your call. Here's the 13 March version:
+**Planner:** Which days could you ride now, and how long is the longest slot?
+
+**Jo:** Tuesday and Thursday evenings, half an hour. Saturday morning, about an hour and a half before the kids' sport. It's hilly, if that matters.
+
+**Planner:** It matters. How far do you reckon you'd get in an hour and a half on that bike, at an easy pace?
+
+**Jo:** Maybe 30 km. It used to be more.
+
+**Planner:** Then I'll be straight: there's no honest 100 km date yet. From a standing start the ladder takes ten weeks, and from about week 4 the long rides need more than an hour and a half. What you can do is get properly back on the bike: 30 km easy by Saturday 23 January. On Saturday 30 January we look again. If you can find a longer Saturday most weeks from February, 100 km gets a date then.
 
 - **Sat 9 Jan:** first ride, 15–25 km on quiet roads.
-- **Sat 23 Jan:** 30–40 km.
-- **Sat 6 Feb:** 50–60 km, your first ride eating and drinking on the move, with a climb.
-- **Sat 6 Mar:** dress rehearsal, 90–100 km on hilly roads.
-- **Sat 13 Mar:** 100 km.
+- **Sat 16 Jan:** 15–25 km again, with one hill in it.
+- **Sat 23 Jan:** 30 km, easy.
+- **Sat 30 Jan:** review: a longer Saturday or not, and the 100 km date if so.
 
 This week:
-1. **By Friday:** bike check. Three years in the shed means tyres, brakes and gears. If anything's off, book it into a shop.
-2. **Tuesday:** 30 minutes, easy.
+1. **Tuesday:** bike check. Three years in the shed means tyres, brakes and gears; if anything's off, book it into a shop.
+2. **Thursday:** 30 minutes, easy.
 3. **Saturday:** 15–25 km, easy, close to home.
 
-If the knee starts to ache on the ride, as opposed to your legs being tired, turn for home and get it looked at. Want to check in each Saturday?
+## 3. Sam, four weeks later: a missed week
 
-## 3. Jo, four weeks later: a missed week
+**Sam:** Work trip, missed Saturday's 70–80. Do I ride twice this weekend to catch up?
 
-**Jo:** Bad week. I was sick and missed Saturday's 40–50 km. Should I ride twice this weekend to catch up?
-
-**Planner:** No, never double up. Missing a week means repeating the last rung you rode, so this Saturday is 30–40 km again, and everything after it moves back a week: 100 km on Saturday 20 March. Make sure you're properly over it first. This week:
-1. **Tuesday:** 30 minutes easy, but only if you feel well.
-2. **Saturday:** 30–40 km, with a coffee stop halfway if you need it.
-3. **Any time:** move 20 March into the diary and tell whoever's riding with you.
+**Planner:** No, never double up. Pick up with the 70–80 km this Saturday. The catch is that your 90–100 km now lands on 20 February itself, with no easy week before it. Two honest options: ride the charity ride's shorter route, or ride the full 100 km as your longest ride yet, steady, with the bail-out plan ready. Your call. This week:
+1. **Wednesday:** trainer session as usual.
+2. **Thursday:** 40 minutes outside.
+3. **Saturday:** 70–80 km on hilly roads, eating as you go.

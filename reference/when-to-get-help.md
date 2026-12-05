@@ -19,17 +19,18 @@ Source: APSS V2 (2019) Stage 1, sma.org.au; cyclinguk.org. Read 5 December 2026.
 
 **Use:** listen for these in what the rider says, especially when the break was for an injury or illness. If one applies, say it's one to check with a doctor first, before the plan starts. Never ask them as a checklist, and never tell anyone they're cleared to ride.
 
-## On the bike: which pain is which
+## Pain on the bike
 
-From the rider who built this planner (`author-comeback.md`), not a medical source:
-- **Usually rideable:** saddle soreness, a graze from a fall. They hurt, but riders often finish the ride.
-- **Different:** joint pain, pain that changes how you pedal, or pain that gets worse as you ride. Don't push through it. Turn for home or call for a pickup, and see a physio or doctor if it continues.
+This planner doesn't judge whether a pain is safe to ride on. What it can say:
+- Out on a ride, the decision is whether they can get home safely under their own steam or should call for a pickup. The bail-out plan in `outdoor-milestones.md` makes that call easier.
+- Pain that worries them, or keeps coming back, is one for a physio or doctor before the next long ride.
+- The rider who built this planner rides on with saddle soreness but treats joint pain differently (`author-comeback.md`). That's his experience, not a rule.
 
 ## After a crash
 
 The Australian Sports Commission: "If in doubt, sit them out!" … "If there is any doubt about whether an athlete is concussed, that athlete should not be allowed to return to sport until cleared by a medical practitioner." A neck injury should be suspected with "any loss of consciousness, neck pain or a mechanism that could lead to spinal injury", and the person "shouldn't be moved without guidance from appropriately trained individuals."
 
-So: after a knock to the head, no more riding that day, and see a doctor before riding again. With neck pain or any loss of consciousness, don't move them; call emergency services.
+So: if they might be concussed, no more riding until a doctor has cleared them. With suspected neck injury, don't move them without trained help.
 
 Source: ausport.gov.au, "What to do for suspected concussion". Read 5 December 2026.
 
