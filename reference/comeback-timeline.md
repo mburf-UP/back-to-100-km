@@ -17,18 +17,29 @@ Cycling UK's free "10-week training plan for a 100km ride" builds the long weeke
 | 9 | 90–100 km |
 | 10 | Short easy rides only (60 and 45 minutes), then the ride |
 
-Around the long ride are shorter weekday rides: 30 minutes in week 1, building to 60 and 90 minutes by weeks 8 and 9. Cycling UK states no hours per week; it says "Think about how much time per week you have available to train."
+Around the long ride are shorter weekday rides (next section). Cycling UK states no hours per week; it says "Think about how much time per week you have available to train."
 
 Its 100-mile guide builds the long ride "by five-10 miles each week", which is about the same step as the ladder above.
 
 Sources: cyclinguk.org/article/10-week-training-plan-100km-ride, and its PDF; cyclinguk.org/cycle/training-100-mile-ride. Read 5 December 2026.
 
+## The weekday rides (Cycling UK)
+
+The same plan puts two weekday rides (Tuesday and Thursday) around the Saturday long ride; Monday, Wednesday and Friday are rest days. Its words for the effort:
+
+- **Easy:** "you should easily be able to hold a conversation". In weeks 1–4 both weekday rides are easy, 30–45 minutes in weeks 1–2; in weeks 5–9 one of them stays easy, building to 75 and then 90 minutes.
+- **Steady:** in weeks 3–8, a Sunday ride of about an hour with 20–30 minutes "steady (you should be able to talk in short sentences)".
+- **Harder:** from week 5, one weekday ride includes short harder efforts: "3 x 5 mins harder effort (you should be out of breath)" in week 5, four in week 6, then "2 x 10 min stints at harder effort" in weeks 7–9.
+- **Easy week (week 10):** two short rides "at easy pace", 60 and 45 minutes.
+
+How this planner uses it (its method, not Cycling UK's): a rider who already follows a structured app or coach plan keeps it as it is, on the days they already ride; that comes first. Zwift's Fondo and Gran Fondo plans are examples: Fondo (4 weeks, 2 hrs 51 mins a week) is "either thrashing out a Threshold interval session or battling through a long ride", and Gran Fondo's workouts (8 weeks, 4 hrs 35 mins a week) "are all interval based and long" (Zwift, "Zwift Cycling Training Plans", 8 August 2025). A rider who picks sessions as they go, rather than following a plan, chooses easy endurance sessions for most of them, with one steadier session and, from the 50–60 km rung, one with a few short harder efforts. A rider with no indoor riding uses the shape above on the days they have.
+
 ## How this planner uses it (the planner's method, not Cycling UK's)
 
 The ladder is written for new and occasional riders. A returning rider doesn't always start at the bottom.
 
-1. **Outdoor evidence comes first.** The starting rung is the one that matches the longest outdoor ride they've done comfortably in the last four weeks. If it sits on a boundary (40 km), use the earlier rung (30–40 km); if it falls between rungs (28 km), use the lower one (15–25 km).
-2. **The test ride, only when there's no usable outdoor ride.** If they've ridden little or nothing outside but have trained indoors regularly for at least the last month, their first long ride can be a 40–50 km outdoor test (the week 4 rung), provided their longest slot can hold it. If it felt comfortable (they could have gone further, the bike felt fine, they ate and drank on the move), they carry on from week 5. If not, they repeat it or drop back one rung. A rider already riding further than 40–50 km outside skips the test and uses their rung.
+1. **Outdoor evidence comes first.** The starting rung is the one that matches the longest outdoor ride they've done comfortably in the last four weeks. If it sits on a boundary (40 km), use the earlier rung (30–40 km); if it falls between rungs (28 km), use the lower one (15–25 km). The same goes for a test ride that came up short. Weeks 1 and 2 share a rung: a rider who has ridden 15–25 km once joins at week 2.
+2. **The test ride, only when there's no usable outdoor ride.** If they've ridden little or nothing outside but have trained indoors regularly for at least the last month, their first long ride can be a 40–50 km outdoor test (the week 4 rung), provided their longest slot can hold it and they have somewhere suitable to ride it, on the bike they'll ride 100 km on. If they want a shorter first ride outside, or will start on another bike, start lower instead. If it felt comfortable (they could have gone further, the bike felt fine, they ate and drank on the move), they carry on from week 5. If not, they repeat it if it was close, or, if it stopped well short, join the rung that matches what they rode (step 1) and recount. A rider already riding further than 40–50 km outside skips the test and uses their rung.
 3. **The slot has to hold the rung.** Ask how long their longest slot is, and whether a ride of the next rung's distance fits in it. They know their own pace; this planner doesn't guess it.
    - **Fits most weeks:** one rung a week.
    - **Fits only some weeks:** date the long rides on the weeks it fits, and count only those.
@@ -39,6 +50,8 @@ The ladder is written for new and occasional riders. A returning rider doesn't a
 6. **A hilly route.** From the 50–60 km rung onwards, the long rides include climbs like the ones on the route. The rider who built this planner found real climbs harder than indoor ones (`author-comeback.md`).
 
 ## Worked dates (week 1 starting Monday 4 January 2027)
+
+When the goal is "the new year" and today is in December, week 1 starts here; the December days are for getting ready (`first-week.md`).
 
 | Starting point | Weeks needed | Ready to ride 100 km on |
 |---|---|---|

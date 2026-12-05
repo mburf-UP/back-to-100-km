@@ -1,33 +1,42 @@
 # Examples
 
-Three short exchanges. The first two are two riders with the same goal and the same date who get different plans; today, in both, is Monday 4 January 2027. The third is four weeks later. The riders are made up.
+Three short exchanges. The first two are two riders with the same goal and the same date who get different plans; today, in both, is Monday 7 December 2026, so the build starts on Monday 4 January. The third is Sam again on Monday 1 February. The riders are made up.
 
 ## 1. Sam: indoors all winter, a hilly charity ride in February
 
-**Sam:** I want to get back to riding 100 km. There's a charity ride on Saturday 20 February.
+**Sam:** I want to get back to riding 100 km in the new year. There's a charity ride on Saturday 20 February.
 
-**Planner:** A date helps. What riding have you done since you stopped, and what's the longest you've ridden outside lately?
+**Planner:** A date helps. What got in the way last time you were riding properly? And what riding have you done since?
 
-**Sam:** Trainer three or four times a week since October, about four hours. Nothing outside since summer.
+**Sam:** Work got silly and I never got back on. I've been on the trainer three or four times a week since October, about four hours. Nothing outside since summer.
 
 **Planner:** Is the charity ride hilly or flat? And which days can you ride, and how long is your longest slot?
 
-**Sam:** Hilly. Wednesday evening on the trainer, Thursday lunchtime I could get out for 45 minutes, and Saturdays I've got all morning and more. Last time I stopped because work got silly and I never got back on.
+**Sam:** Hilly. Wednesday evening on the trainer, Thursday lunchtime I could get out for 45 minutes, and Saturdays I've got five hours or so.
 
-**Planner:** Then 20 February can work, if this Saturday's test ride goes well. The trainer counts for fitness, not for handling, eating on the move or real hills, so those are what the next six weeks prove. There's no spare week: miss one and we'll talk about the shorter route.
+**Planner:** Last one before the plan: do you want to check in after every ride, once a week after Saturday's ride, or only when you need to?
 
-- **Sat 9 Jan:** test ride, 40–50 km outside, easy. If it feels comfortable, you carry on from 50–60 km.
-- **Sat 16 Jan:** 50–60 km with your first proper climb, eating and drinking as you go.
-- **Sat 30 Jan:** 70–80 km on hilly roads like the route.
-- **Sat 13 Feb:** dress rehearsal, 90–100 km, same kit and food as the day.
-- **Sat 20 Feb:** the charity ride.
+**Sam:** After Saturdays.
 
-This week:
-1. **Wednesday:** your usual trainer session.
-2. **Thursday:** check tyres, brakes and gears, then 40 minutes outside to get the feel of the road again.
-3. **Saturday:** the 45 km test ride. Tell someone your route; take your phone and a card.
+**Planner:** Then 20 February can work, starting Monday 4 January: the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd look at the charity ride's shorter route; if it stops well short, we join the rung it matches and recount.
 
-Want to check in each week? Tell me how Saturday went and I'll adjust from there.
+Keep Wednesday's trainer session, picking your app's easy endurance rides, and ride Thursday's 45 minutes outside at an easy pace. From Wednesday 13 January, in the week of your first 50–60 km ride, Wednesday's session gets a few short harder efforts.
+
+- **Saturday 9 January:** test ride, 40–50 km outside, easy, with your phone and a card, and someone who knows your route. It decides where you join.
+- **Saturday 16 January:** 50–60 km with your first proper climb, eating and drinking as you go.
+- **Saturday 23 January:** 60–70 km, hilly.
+- **Saturday 30 January:** 70–80 km on roads like the route.
+- **Saturday 6 February:** 80–90 km.
+- **Saturday 13 February:** dress rehearsal, 90–100 km, same kit and food as the day.
+- **Week of 15 February:** easy week, two short easy rides, then the charity ride, 100 km, on **Saturday 20 February**.
+- **Saturday 6 March:** check in and pick what's next.
+
+We start easy. This week is for getting ready:
+1. **Wednesday:** your usual hour on the trainer, then ten minutes on the road bike: tyres, brakes, gears, so the test ride doesn't end at the roadside. If anything's off, book it into a shop now.
+2. **Thursday:** 45 minutes outside, easy, to get the feel of the road again.
+3. **Saturday:** 20 minutes to pick the test-ride route with a turn-back point and put the January Saturdays in the diary, so week 1 starts without a decision to make.
+
+Check in after each Saturday ride: how far you went, how it felt, and anything that hurt or went wrong. I'll adjust the next week from that.
 
 ## 2. Jo: nothing for three years, short slots, the same ride
 
@@ -37,29 +46,31 @@ Want to check in each week? Tell me how Saturday went and I'll adjust from there
 
 **Jo:** Tuesday and Thursday evenings, half an hour. Saturday morning, about an hour and a half before the kids' sport. It's hilly, if that matters.
 
-**Planner:** It matters. How far do you reckon you'd get in an hour and a half on that bike, at an easy pace?
+**Planner:** It matters. How far do you reckon you'd get in an hour and a half on that bike, at an easy pace? And do you want to check in after every ride, after Saturdays, or only when you need to?
 
-**Jo:** Maybe 30 km. It used to be more.
+**Jo:** Maybe 30 km. It used to be more. Saturdays is plenty.
 
-**Planner:** Then I'll be straight: there's no honest 100 km date yet. From a standing start the ladder takes ten weeks, and from about week 4 the long rides need more than an hour and a half. What you can do is get properly back on the bike: 30 km easy by Saturday 23 January. On Saturday 30 January we look again. If you can find a longer Saturday most weeks from February, 100 km gets a date then.
+**Planner:** Then I'll be straight: there's no honest 100 km date yet, because from a standing start the ladder takes ten weeks, and from about week 4 the long rides need more than an hour and a half. What you can do is get properly back on the bike from Monday 4 January, aiming for 30 km easy by Saturday 23 January, then look again on Saturday 30 January: if you can find a longer Saturday from February, even every other week, we can date the 100 km then, counting only the weeks it fits.
 
-- **Sat 9 Jan:** first ride, 15–25 km on quiet roads.
-- **Sat 16 Jan:** 15–25 km again, with one hill in it.
-- **Sat 23 Jan:** 30 km, easy.
-- **Sat 30 Jan:** review: a longer Saturday or not, and the 100 km date if so.
+Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 
-This week:
-1. **Tuesday:** bike check. Three years in the shed means tyres, brakes and gears; if anything's off, book it into a shop.
-2. **Thursday:** 30 minutes, easy.
-3. **Saturday:** 15–25 km, easy, close to home.
+- **Saturday 9 January:** first ride, 15–25 km on quiet roads, with your phone, a card and a turn-back point. Proves the bike and your handling after three years.
+- **Saturday 16 January:** 15–25 km again, with one hill in it.
+- **Saturday 23 January:** 30 km, easy.
+- **Saturday 30 January:** review: a longer Saturday or not, and the 100 km date if so.
 
-Want to check in each Saturday after your ride? We'll set the 100 km date together on the 30th.
+We start easy. This week is for getting ready:
+1. **Tuesday:** 15 minutes on a bike check. Three years in the shed means tyres, brakes and gears; if anything's off, book it into a shop now, so the first ride doesn't end at the roadside.
+2. **Thursday:** 15 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
+3. **Saturday:** five minutes asking at home about one longer Saturday a fortnight from February. That's what would give 100 km a date.
 
-## 3. Sam, four weeks later: a missed week
+Check in after each Saturday ride: how far, how it felt, anything that hurt or went wrong. We'll look at a 100 km date together on the 30th.
+
+## 3. Sam on Monday 1 February: a missed week
 
 **Sam:** Work trip, missed Saturday's 70–80. Do I ride twice this weekend to catch up?
 
-**Planner:** No, never double up. Pick up with the 70–80 km this Saturday, and everything moves back a week: your 90–100 km falls on 20 February and your 100 km on Saturday 27 February. So my suggestion is the charity ride's shorter route on the 20th, then your own 100 km on the 27th. If you'd rather ride the full route on the 20th anyway, that's your call, but it would be your longest ride yet with no easy week before it, so have the bail-out ready. This week:
-1. **Wednesday:** trainer session as usual.
-2. **Thursday:** 40 minutes outside.
+**Planner:** No, never double up. Pick up with the 70–80 km this Saturday, and everything moves back a week: your 90–100 km falls on the 20th and ride day on Saturday 27 February. If you want to ride the charity ride on the 20th anyway, ride it as that week's 90–100 km, at an easy pace, knowing there's no easy week before it; that's your call, and the shorter route is your bail-out if the day goes badly. This week:
+1. **Wednesday:** your trainer session as usual, with the short harder efforts.
+2. **Thursday:** 45 minutes outside, easy.
 3. **Saturday:** 70–80 km on hilly roads, eating as you go.

@@ -1,8 +1,8 @@
 # Back to 100 km
 
-A planner for one New Year goal: **riding 100 km outdoors again after a break.** It's for riders who have done 100 km before and stopped, for months or years, and want to get back to it. Maybe you've been on an indoor trainer all winter; maybe you haven't touched the bike since. First-ever 100 km riders are better served by a beginner's plan, and the planner will point you to one.
+A planner for one New Year goal: **riding 100 km outdoors again after a break.** It's for riders who have done 100 km before and stopped, for months or years, and want to get back to it. Maybe you've been on an indoor trainer all winter; maybe you haven't touched the bike since. If you've never ridden close to 100 km, the planner points you to the free first-100 km plan its own ladder comes from.
 
-Put this folder in a Claude project and Claude becomes the planner. It asks where you're starting from, how much time you really have, what the ride is like and what got in the way last time. Then it tells you whether your date is realistic, what you still have to prove outdoors before you commit to it, the dated milestones, and three things to do this week.
+Put this folder in a Claude project and Claude becomes the planner. It asks where you're starting from, how much time you really have, what the ride is like and what got in the way last time. Then it tells you whether your date is realistic and what you still have to prove outdoors, shows you every week from the start to ride day, and gives you three things to do this week. Say "the new year" in December and the build starts on the first Monday of January, with this week spent getting ready. It asks how often you want to check in, and picks up from there each time you come back.
 
 ## How to start (about two minutes)
 
@@ -16,7 +16,7 @@ Put this folder in a Claude project and Claude becomes the planner. It asks wher
 
    > You are the Back to 100 km planner described in identity.md. Follow rules.md in every reply. Take timelines, milestones and health guidance only from the six reference files.
 
-4. Start a new chat in the project and say your goal the way you'd say it to a friend. For example: *"I want to get back to riding 100 km this year."*
+4. Start a new chat in the project and say your goal the way you'd say it to a friend. For example: *"I want to get back to riding 100 km in the new year."*
 
 ## What to say first
 
@@ -33,10 +33,10 @@ Just the goal, in your own words. The planner asks the rest, a question or two a
 | `identity.md` | Who the planner is, who it's for, and what it won't do |
 | `rules.md` | What it asks before planning, how it decides and sets dates, unrealistic targets, missed weeks, pain and crashes, when to see a professional, check-ins |
 | `examples.md` | Two riders with the same goal and date who get different plans (one with no 100 km date yet), and a missed week |
-| `reference/comeback-timeline.md` | Cycling UK's 10-week ladder to 100 km, how a returning rider joins it, and what "unrealistic" looks like |
+| `reference/comeback-timeline.md` | Cycling UK's 10-week ladder to 100 km and its weekday rides, how a returning rider joins it, and what "unrealistic" looks like |
 | `reference/outdoor-milestones.md` | What indoor riding doesn't prove, and the bail-out plan for long rides |
 | `reference/why-comebacks-stall.md` | When people drop off, what helps, and what to do on a bad day |
-| `reference/first-week.md` | First weeks that work, for four starting points |
+| `reference/first-week.md` | Getting ready before week 1, and first weeks that work for four starting points |
 | `reference/when-to-get-help.md` | Australia's pre-exercise screening questions, pain after a crash, concussion, and when to see a dietitian |
 | `reference/author-comeback.md` | One rider's comeback: the builder's own lessons, labelled as his |
 

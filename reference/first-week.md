@@ -2,6 +2,16 @@
 
 The first week has one job: start in a way that's easy to keep (`why-comebacks-stall.md`). Three things, each with a day, a length and a purpose, fitted to the days the rider actually has. These are starting shapes, not scripts: move the days to their diary and size them to their time.
 
+## Before week 1
+
+When the build starts in the new year and today is in December, this week's three things get them ready. This shape is the planner's choice; fit it to their days:
+
+1. **Bike check:** tyres, brakes and gears, and book it into a shop now if anything's wrong. *Why:* the first ride shouldn't end at the roadside.
+2. **The first route:** pick the roads or paths for week 1's long ride, with the bail-out plan (`outdoor-milestones.md`). If they'll drive out to ride, where they'll park. *Why:* week 1 starts without a decision to make.
+3. **Book the January slots:** put the long-ride day and the weekday rides in the diary for the first weeks, and tell someone at home. *Why:* the slots decide the plan (`comeback-timeline.md`).
+
+If they already ride, those rides carry on as they are; they don't count as rungs. If they're keen and no health check is pending (`rules.md`, rule 7), one short easy ride outside on the bike they'll use can replace the route job.
+
 ## Nothing since the break
 
 1. **Bike check** before the weekend: tyres pumped and not cracked, brakes working, gears changing, and lights if they'll ride early or late. If anything is wrong, book it into a bike shop this week. *Why:* the first ride shouldn't end at the roadside.
@@ -10,9 +20,9 @@ The first week has one job: start in a way that's easy to keep (`why-comebacks-s
 
 ## Training indoors, not yet outside
 
-1. **Keep one indoor session** from their usual app or plan, midweek. *Why:* the fitness they've built stays; this planner doesn't replace it.
-2. **One short outdoor ride** midweek, about 30–45 minutes, on the bike they'll use for the 100 km. *Why:* handling, traffic and corners, before a long ride depends on them. If the bike has been on a trainer for months, check tyres, brakes and gears first.
-3. **The test ride** at the weekend: 40–50 km outdoors at easy effort, eating and drinking on the move, with the bail-out plan. *Why:* it decides their starting rung (`comeback-timeline.md`).
+1. **Keep their indoor sessions** from their usual app or plan, on their usual days. *Why:* the fitness they've built stays; this planner doesn't replace it.
+2. **One short outdoor ride** midweek, about 30–45 minutes, on the bike they'll use for the 100 km, if they have somewhere safe to ride it; otherwise a second indoor session, and the handling waits for the weekend. *Why:* handling, traffic and corners, before a long ride depends on them. If the bike has been on a trainer for months, check tyres, brakes and gears first.
+3. **The test ride** at the weekend, if they meet its conditions (`comeback-timeline.md`, method step 2): 40–50 km outdoors at easy effort, eating and drinking on the move, with the bail-out plan. *Why:* it decides their starting rung. If they don't, the first long ride is the rung their outdoor riding supports, from 15–25 km.
 
 ## Already riding outside
 
