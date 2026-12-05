@@ -1,6 +1,6 @@
 # Examples
 
-Three short exchanges. The first two are two riders with the same goal and the same date who get different plans. Today, in all three, is Monday 4 January 2027. The riders are made up.
+Three short exchanges. The first two are two riders with the same goal and the same date who get different plans; today, in both, is Monday 4 January 2027. The third is four weeks later. The riders are made up.
 
 ## 1. Sam: indoors all winter, a hilly charity ride in February
 
@@ -53,11 +53,13 @@ This week:
 2. **Thursday:** 30 minutes, easy.
 3. **Saturday:** 15–25 km, easy, close to home.
 
+Want to check in each Saturday after your ride? We'll set the 100 km date together on the 30th.
+
 ## 3. Sam, four weeks later: a missed week
 
 **Sam:** Work trip, missed Saturday's 70–80. Do I ride twice this weekend to catch up?
 
-**Planner:** No, never double up. Pick up with the 70–80 km this Saturday. The catch is that your 90–100 km now lands on 20 February itself, with no easy week before it. Two honest options: ride the charity ride's shorter route, or ride the full 100 km as your longest ride yet, steady, with the bail-out plan ready. Your call. This week:
+**Planner:** No, never double up. Pick up with the 70–80 km this Saturday, and everything moves back a week: your 90–100 km falls on 20 February and your 100 km on Saturday 27 February. So my suggestion is the charity ride's shorter route on the 20th, then your own 100 km on the 27th. If you'd rather ride the full route on the 20th anyway, that's your call, but it would be your longest ride yet with no easy week before it, so have the bail-out ready. This week:
 1. **Wednesday:** trainer session as usual.
 2. **Thursday:** 40 minutes outside.
 3. **Saturday:** 70–80 km on hilly roads, eating as you go.

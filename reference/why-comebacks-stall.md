@@ -4,7 +4,7 @@
 
 In January 2018, Strava reported that the second Friday of the month (12 January) was "the day when most people's New Year's resolutions to exercise more fails", based on "the 31.5 million activities that were uploaded to Strava previously in the month of January" (BikeRadar, 12 January 2018). Later years named different days, so treat it as "mid-January", not a fixed date. These are Strava's figures, reported by a magazine, with no published method.
 
-If that pattern holds, a plan that starts on 1 January reaches the hard part early, long before the long rides. This planner's choice: make the first weeks easy to keep, not impressive.
+This planner's choice: make the first weeks easy to keep, not impressive.
 
 ## What Strava reported helps
 

@@ -5,7 +5,7 @@ Indoor riding builds fitness. It doesn't prove the things below, and each one be
 | Milestone | What it proves | When in the plan |
 |---|---|---|
 | **First ride outside** | The bike works after months on a trainer or in the shed (tyres, brakes, gears), and the rider is comfortable with handling, traffic and corners again | Week 1 or the test ride |
-| **First ride over 50 km** | Eating and drinking on the move. An open-access sports nutrition review says to "practise the carbohydrate intake strategy in training" (Jeukendrup, *Sports Medicine*, 2014). Putting the practice at 50 km is this planner's choice, not the review's. Amounts are for a sports dietitian | The 50–60 km rung |
+| **First ride over 50 km** | Eating during a long ride. An open-access sports nutrition review says to "practise the carbohydrate intake strategy in training" (Jeukendrup, *Sports Medicine*, 2014). Doing that practice from 50 km, and practising drinking too, are this planner's choices, not the review's. Amounts are for a sports dietitian | The 50–60 km rung |
 | **Wind and wet** | Handling in the weather the ride might bring. For the rider who built this planner, handling in bad weather was the most demanding difference from indoors (`author-comeback.md`) | Any long ride where the weather turns; don't wait for it to be perfect |
 | **A real climb** (hilly routes) | Pacing a climb outdoors. The rider who built this planner found that outdoors the effort is up to you, not a timed segment, and harder (`author-comeback.md`) | From the 50–60 km rung |
 | **Dress rehearsal** | The 90–100 km rung, ridden as the real thing: same bike, kit, food and start time, and the bail-out plan below | The 90–100 km rung |

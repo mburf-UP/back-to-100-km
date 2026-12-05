@@ -33,6 +33,7 @@ The ladder is written for new and occasional riders. A returning rider doesn't a
    - **Fits most weeks:** one rung a week.
    - **Fits only some weeks:** date the long rides on the weeks it fits, and count only those.
    - **Fits no week:** give a shorter first goal they can reach with the slots they have (the longest rung their slot holds), with a date, and a review date. Leave the 100 km date open, and say what would open it: a longer slot, most weeks, from the rung where they've reached their limit.
+   - **Not even the first rung (15–25 km) fits:** make the first goal time-based instead: two comfortable rides a week of their slot's length, with a milestone date two weeks out and a review date a week after it, when you look at whether a longer slot is possible.
 4. **One rung a week at most.** No skipping rungs, and no doubling up after a missed week.
 5. **Weeks needed.** The starting rung counts as week one of their plan. Count the rungs from there to 90–100 km, add the easy week, and ride day falls at the end of the easy week.
 6. **A hilly route.** From the 50–60 km rung onwards, the long rides include climbs like the ones on the route. The rider who built this planner found real climbs harder than indoor ones (`author-comeback.md`).
@@ -43,7 +44,7 @@ The ladder is written for new and occasional riders. A returning rider doesn't a
 |---|---|---|
 | Nothing since the break (week 1) | 10 | Saturday 13 March |
 | Indoors regularly; test ride passes, carry on from week 5 | 7 (test week, weeks 5–9, easy week) | Saturday 20 February |
-| Riding 60–70 km outside already (week 6) | 5 (weeks 6–9, easy week) | Saturday 6 February |
+| Riding 65–70 km outside already (week 6) | 5 (weeks 6–9, easy week) | Saturday 6 February |
 
 Recount for any other start date. These are the earliest dates if nothing goes wrong; a plan with one spare week survives a missed week without moving.
 

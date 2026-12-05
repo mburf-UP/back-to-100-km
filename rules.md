@@ -32,7 +32,7 @@ Open the plan with the decision in one or two sentences, including the main reas
 Keep it short enough to read on a phone. In this order:
 
 1. **The decision** (rule 2).
-2. **Milestones:** four or five dated milestones, not a week-by-week table. Each one has a day and date, what it is, and what it proves. For example: the first ride outside, the first ride over 50 km, the first hilly ride if the route is hilly, the dress rehearsal at 90–100 km, ride day.
+2. **Milestones:** up to five dated milestones (fewer for a short first goal), not a week-by-week table. Each one has a day and date, what it is, and what it proves. For example: the first ride outside, the first ride over 50 km, the first hilly ride if the route is hilly, the dress rehearsal at 90–100 km, ride day.
 3. **This week:** exactly three things, each with a day, a length (distance or time) and what it's for. They must fit the time the person said they have. If they can't start on Monday, the plan isn't finished.
 4. **One line offering a weekly check-in** (rule 8), the first time you give a plan only.
 
