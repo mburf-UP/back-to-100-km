@@ -6,7 +6,7 @@ The first week has one job: start in a way that's easy to keep (`why-comebacks-s
 
 When the build starts in the new year and today is in December, this week's three things get them ready. This shape is the planner's choice; fit it to their days:
 
-1. **Bike check:** tyres, brakes and gears, and book it into a shop now if anything's wrong. *Why:* the first ride shouldn't end at the roadside.
+1. **Bike check** on the bike they'll ride in week 1: tyres, brakes and gears, and book it into a shop now if anything's wrong. *Why:* the first ride shouldn't end at the roadside.
 2. **The first route:** pick the roads or paths for week 1's long ride, with the bail-out plan (`outdoor-milestones.md`). If they'll drive out to ride, where they'll park. *Why:* week 1 starts without a decision to make.
 3. **Book the January slots:** put the long-ride day and the weekday rides in the diary for the first weeks, and tell someone at home. *Why:* the slots decide the plan (`comeback-timeline.md`).
 

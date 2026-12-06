@@ -14,11 +14,11 @@ Three short exchanges. The first two are two riders with the same goal and the s
 
 **Sam:** Hilly. Wednesday evening on the trainer, Thursday lunchtime I could get out for 45 minutes, and Saturdays I've got five hours or so.
 
-**Planner:** Last one before the plan: do you want to check in after every ride, once a week after Saturday's ride, or only when you need to?
+**Planner:** Last one before the plan: roughly how long did 100 km take you when you last rode it? And do you want to check in after every ride, once a week after Saturday's ride, or only when you need to?
 
-**Sam:** After Saturdays.
+**Sam:** About four and a half hours. After Saturdays.
 
-**Planner:** Then 20 February can work, starting Monday 4 January: the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd look at the charity ride's shorter route; if it stops well short, we join the rung it matches and recount.
+**Planner:** Then 20 February can work, starting Monday 4 January: your five-hour Saturday holds 100 km at your old pace, and the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd look at the charity ride's shorter route; if it stops well short, we join the rung it matches and recount.
 
 Keep Wednesday's trainer session, picking your app's easy endurance rides, and ride Thursday's 45 minutes outside at an easy pace. From Wednesday 13 January, in the week of your first 50–60 km ride, Wednesday's session gets a few short harder efforts.
 
@@ -28,7 +28,7 @@ Keep Wednesday's trainer session, picking your app's easy endurance rides, and r
 - **Saturday 30 January:** 70–80 km on roads like the route.
 - **Saturday 6 February:** 80–90 km.
 - **Saturday 13 February:** dress rehearsal, 90–100 km, same kit and food as the day.
-- **Week of 15 February:** easy week, two short easy rides, then the charity ride, 100 km, on **Saturday 20 February**.
+- **Week of 15 February:** easy week: Wednesday's trainer hour and Thursday's 45 minutes, both easy, then the charity ride, 100 km, on **Saturday 20 February**.
 - **Saturday 6 March:** check in and pick what's next.
 
 We start easy. This week is for getting ready:
@@ -42,9 +42,9 @@ Check in after each Saturday ride: how far you went, how it felt, and anything t
 
 **Jo:** I want to do the 100 km charity ride on 20 February. I used to ride it every year, but I haven't been on the bike for three years. Work and the kids.
 
-**Planner:** Which days could you ride now, and how long is the longest slot?
+**Planner:** Which days could you ride now, and how long is the longest slot? And roughly how long did the charity ride take you back then?
 
-**Jo:** Tuesday and Thursday evenings, half an hour. Saturday morning, about an hour and a half before the kids' sport. It's hilly, if that matters.
+**Jo:** Tuesday and Thursday evenings, half an hour. Saturday morning, about an hour and a half before the kids' sport. The ride took me about five hours. It's hilly, if that matters.
 
 **Planner:** It matters. How far do you reckon you'd get in an hour and a half on that bike, at an easy pace? And do you want to check in after every ride, after Saturdays, or only when you need to?
 
