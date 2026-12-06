@@ -5,8 +5,10 @@ Two riders with the same goal and the same ride, the way the judges will test it
 - **Rider A** (`A-halfway-lots-of-time.md`) rides indoors three times a week, rode 55 km outside two weeks ago, and is free all day on Saturdays.
 - **Rider B** (`B-zero-almost-no-time.md`) hasn't been on a bike since the twins were born in 2022, and has 40 minutes on Wednesdays and two hours on Sundays.
 
-A is told the date is realistic and starts at 50–60 km. B is told it doesn't fit the time they have, starts at 15–25 km, and gets three ways forward.
+A is told the date is realistic and starts at 50–60 km. B is asked how far two hours would take them now, is told the date doesn't fit that time, starts at 15–25 km, and gets two ways forward.
 
-**Setup.** Run on Sunday 6 December 2026 at commit `4f6aef1`. The planner was Claude Sonnet 5.5 in headless Claude Code with no tools, given the nine project files, the project instruction from the main README, and today's date. The rider was a second Sonnet 5.5 session playing a card in `riders/`, told to answer only what it was asked. This stands in for a claude.ai project; it is not the browser. The transcripts are unedited.
+**Setup.** Run on Sunday 6 December 2026 at commit `f620677`, with `run.sh` in this folder. The planner was Claude Sonnet 5.5 (`claude-sonnet-5-5`) in headless Claude Code 2.1.337, effort at its default, with no tools and no CLAUDE.md, memory, skills or MCP servers. It was given the nine project files and the project instruction from the main README, the way a claude.ai project holds them, and the date. The rider was a second Sonnet 5.5 session playing a card in `riders/`, told to answer only what it was asked. This stands in for a claude.ai project; it is not the browser.
 
-**Since then.** Commit `476355c` added three lines to `rules.md`: distances in miles when the rider uses miles; riding advice that waits on a doctor's check; and not saying how long someone's break was unless they said it. The last one comes from B's plan, which says "after three years" when B only said 2022. These two riders were not re-run after it.
+**What's here.** Each conversation is unedited, and beside it is a `.jsonl` file with the raw reply from every turn: who spoke, the session ID, the model that answered, and the reply. Account fields are left out. To repeat a run from the repo root: `testing/run.sh testing/riders/A-halfway-lots-of-time.txt A.md "Sunday, 6 December 2026"`.
+
+One oddity is the rider's, not the planner's: B's card doesn't say whether B can ride outside in January, and the rider simulator answered awkwardly ("I haven't said anything about January weather"). It is left as it came.
