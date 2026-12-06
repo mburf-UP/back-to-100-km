@@ -66,9 +66,9 @@ Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 Each Saturday ride has the same bail-out: your phone charged, someone at home who knows your loop and can fetch you, a card, where the loop passes a main road or a town, and a turn-back point.
 
 We start easy. This week is for getting ready:
-1. **Tuesday 8 December:** 15 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, so the first ride doesn't end at the roadside.
-2. **Thursday 10 December:** 15 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
-3. **Saturday 12 December:** five minutes asking at home about one longer Saturday a fortnight from February. That's what would give 100 km a date.
+1. **Tuesday 8 December:** 10 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, so the first ride doesn't end at the roadside.
+2. **Wednesday 9 December:** 20 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
+3. **Thursday 10 December:** 10 minutes asking at home about one longer Saturday a fortnight from February. That's what would give 100 km a date.
 
 Check in after each Saturday ride: how far, how it felt, anything that hurt or went wrong. We'll look at a 100 km date together on the 30th.
 
