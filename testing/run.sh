@@ -1,6 +1,6 @@
 #!/bin/bash
 # Re-run a test rider against the planner, the way testing/ was made.
-# usage (from the repo root):  testing/run.sh testing/riders/A-halfway-lots-of-time.txt out.md "Sunday, 6 December 2026"
+# usage (from the repo root):  testing/run.sh testing/riders/A-halfway-lots-of-time.txt out.md "Sunday, 6 December 2026" [max rider turns, default 8]
 # Needs Claude Code (the `claude` command) signed in. Writes the transcript to out.md and the
 # raw replies to out.jsonl: first one record of how the run was set up, then one JSON object per turn.
 #
@@ -67,6 +67,8 @@ except ValueError:
     sys.exit("run.sh: no reply from claude (" + sys.argv[1] + ")")
 if d.get("is_error") or d.get("subtype") != "success":
     sys.exit("run.sh: claude returned an error (" + sys.argv[1] + ")")
+if not isinstance(d.get("result"), str) or not d["result"].strip():
+    sys.exit("run.sh: claude returned an empty reply (" + sys.argv[1] + ")")
 keep = {k: d.get(k) for k in ("type", "subtype", "is_error", "stop_reason", "session_id", "uuid", "num_turns", "duration_ms", "modelUsage", "result")}
 print(json.dumps({"speaker": sys.argv[1], **keep}, ensure_ascii=False))' "$who" "$json" "$rc" >> "$RAW" || return 1
   python3 -c 'import json, sys; print(json.loads(sys.argv[1])["result"])' "$json"

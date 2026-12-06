@@ -6,9 +6,9 @@ Three short exchanges. The first two are two riders with the same goal and the s
 
 **Sam:** I want to get back to riding 100 km in the new year. There's a charity ride on Saturday 20 February.
 
-**Planner:** A date helps. What got in the way last time you were riding properly? And what riding have you done since?
+**Planner:** What got in the way last time you were riding properly? And what riding have you done since?
 
-**Sam:** Work got silly and I never got back on. I've been on the trainer three or four times a week since October, about four hours. Nothing outside since summer.
+**Sam:** Work got silly and I never got back on. I've been on the trainer every Wednesday evening since October, an hour or so. Nothing outside since summer.
 
 **Planner:** Can you get outside near home in January, or will the weather keep you on the trainer? And which days can you ride, and how long is your longest slot?
 
@@ -26,7 +26,7 @@ Keep Wednesday's trainer session, picking your app's easy endurance rides, and r
 - **Saturday 16 January:** 50–60 km with your first proper climb, eating and drinking as you go.
 - **Saturday 23 January:** 60–70 km, hilly.
 - **Saturday 30 January:** 70–80 km on roads like the route.
-- **Saturday 6 February:** 80–90 km.
+- **Saturday 6 February:** 80–90 km, with climbs like the route's.
 - **Saturday 13 February:** dress rehearsal, 90–100 km, same bike, kit, food and start time as the day.
 - **Week of 15 February:** easy week: 60 minutes on the trainer on Wednesday 17 February and 45 minutes outside on Thursday 18 February, both easy, then the charity ride, 100 km, on **Saturday 20 February**.
 - **Saturday 6 March:** check in and pick what's next.
@@ -79,12 +79,12 @@ Check in after each Saturday ride: how far, how it felt, anything that hurt or w
 **Planner:** No, never double up. Your plan had no spare week, so everything moves back a week, ride day included:
 
 - **Saturday 6 February:** 70–80 km on hilly roads, eating as you go.
-- **Saturday 13 February:** 80–90 km.
+- **Saturday 13 February:** 80–90 km, with climbs like the route's.
 - **Saturday 20 February:** dress rehearsal, 90–100 km, same bike, kit, food and start time as the day.
 - **Week of 22 February:** easy week: 60 minutes on the trainer on Wednesday 24 February and 45 minutes outside on Thursday 25 February, both easy, then the 100 km on **Saturday 27 February**.
 - **Saturday 13 March:** check in and pick what's next.
 
-There's still no spare week, so another missed week would move ride day again. If you want to ride the charity ride on the 20th anyway, ride it as that week's 90–100 km at an easy pace, knowing there's no easy week before it. That's your call, and if it has a shorter route, that's your fallback if the day goes badly.
+There's still no spare week, so another missed week would move ride day again. If you want to ride the charity ride on the 20th anyway, and the 80–90 km on the 13th went well, ride it as that week's 90–100 km at an easy pace, knowing there's no easy week before it. That's your call, and if it has a shorter route, that's your fallback if the day goes badly.
 
 Every long ride keeps the same bail-out: a charged phone and someone who knows your route and can come and get you, a card, where the route passes a main road, a town or a station, and a turn-back point.
 

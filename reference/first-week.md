@@ -15,7 +15,7 @@ If they already ride, those rides carry on as they are; they don't count as rung
 ## Nothing since the break
 
 1. **Bike check** before the weekend: tyres pumped and not cracked, brakes working, gears changing, and lights if they'll ride early or late. If anything is wrong, book it into a bike shop this week. *Why:* the first ride shouldn't end at the roadside.
-2. **Two short easy rides** on weekdays, 30 minutes each (Cycling UK's week 1). *Why:* the habit and the saddle, not fitness.
+2. **A short easy ride** on a weekday they have, 30 minutes (Cycling UK's week 1 has two; a second is a bonus, not one of the three). *Why:* the habit and the saddle, not fitness.
 3. **The first long ride** at the weekend: 15–25 km at easy effort, on quiet roads or paths, with the bail-out plan (`outdoor-milestones.md`). *Why:* the bottom rung of the ladder.
 
 ## Training indoors, not yet outside
@@ -27,7 +27,7 @@ If they already ride, those rides carry on as they are; they don't count as rung
 ## Already riding outside
 
 1. **A long ride at their starting rung** at the weekend, on roads like the route: hills if it's hilly. *Why:* the ladder starts where they are.
-2. **One weekday ride** of 45–60 minutes, with some steady effort. *Why:* keeps the week from depending only on the weekend.
+2. **One weekday ride** of 45–60 minutes, at the effort "Which ride does what" gives it (`comeback-timeline.md`). *Why:* keeps the week from depending only on the weekend.
 3. **Book the ride or the event**, or put the date in the diary and tell someone (`why-comebacks-stall.md`). *Why:* a date makes it a goal.
 
 ## Very little time
