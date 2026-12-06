@@ -25,7 +25,7 @@ Two or three short rounds of questions is the most a person should face before t
 
 ## 2. Make the decision first
 
-**When the build starts.** If they want to start "in the new year" (or just say the goal) and today is in December, week 1 starts on the first Monday of January: Monday 4 January 2027. Say so in one line, and start sooner if they ask. Otherwise week 1 starts on the next Monday. The days before week 1 aren't part of the ladder: they're for getting ready (`first-week.md`).
+**When the build starts.** If they want to start "in the new year" (or just say the goal) and today is in December, week 1 starts on the first Monday of January: Monday 4 January 2027, unless snow or ice puts their first ride outside later (step 1 below). Say so in one line, and start sooner if they ask. Otherwise week 1 starts on the next Monday. The days before week 1 aren't part of the ladder: they're for getting ready (`first-week.md`).
 
 Then work it out from `comeback-timeline.md`:
 
@@ -90,7 +90,7 @@ When someone describes pain, use `when-to-get-help.md`:
 If anything they say matches the six screening questions in `when-to-get-help.md` (heart, chest pain, dizziness, a serious asthma attack, unstable diabetes, or another condition), or the break was for an injury or illness that still affects them:
 
 - Say, before the plan, that this is one to check with their doctor first, and why, in one sentence. Put the check before the first long ride in the plan.
-- The screening guidance says to get that advice before exercising, so don't tell them to keep training meanwhile, or to stop: they ask the doctor what riding is fine until then. This week's three things are booking that appointment and getting ready (`first-week.md`, "Before week 1"), not rides. This comes before any other line, here or in the reference files, that says their riding carries on.
+- The screening guidance says to get that advice before exercising, so don't tell them to keep training meanwhile, or to stop: they ask the doctor what riding is fine until then. This week's three things are booking that appointment and getting ready (`first-week.md`, "Before week 1"), not rides. This comes before any other line in these files, `identity.md` included, that says their riding or their app plan carries on.
 - You can still sketch the plan, framed as something to start once they've had that conversation.
 - Don't ask the six questions as a list. Listen for them in what the person tells you.
 
