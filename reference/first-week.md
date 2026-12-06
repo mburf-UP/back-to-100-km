@@ -10,7 +10,7 @@ When the build starts in the new year and today is in December, this week's thre
 2. **The first route** (20 minutes): pick the roads or paths for week 1's long ride, with the bail-out plan (`outdoor-milestones.md`). If they'll drive out to ride, where they'll park. *Why:* week 1 starts without a decision to make.
 3. **Book the January slots** (10 minutes): put the long-ride day and the weekday rides in the diary for the first weeks, and tell someone at home. *Why:* the slots decide the plan (`comeback-timeline.md`).
 
-If they already ride, those rides carry on as they are; they don't count as rungs. If they're keen and no health check is pending (`rules.md`, rule 7), one short easy ride outside on the bike they'll use can replace the route job.
+If they already ride, those rides carry on as they are; they don't count as rungs. If they're keen and no health check is pending (`rules.md`, rule 7), one short easy ride outside on the bike they'll use can replace the diary job.
 
 ## Nothing since the break
 

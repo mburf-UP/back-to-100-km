@@ -24,10 +24,10 @@ Keep Wednesday's trainer session, picking your app's easy endurance rides, and r
 
 - **Saturday 9 January:** test ride, 40–50 km outside, easy, eating and drinking as you go. It decides where you join.
 - **Saturday 16 January:** 50–60 km with your first proper climb, eating and drinking as you go.
-- **Saturday 23 January:** 60–70 km, hilly.
-- **Saturday 30 January:** 70–80 km on roads like the route.
+- **Saturday 23 January:** 60–70 km, with climbs like the route's.
+- **Saturday 30 January:** 70–80 km, with climbs like the route's.
 - **Saturday 6 February:** 80–90 km, with climbs like the route's.
-- **Saturday 13 February:** dress rehearsal, 90–100 km, same bike, kit, food and start time as the day.
+- **Saturday 13 February:** dress rehearsal, 90–100 km, with climbs like the route's, same bike, kit, food and start time as the day.
 - **Week of 15 February:** easy week: 60 minutes on the trainer on Wednesday 17 February and 45 minutes outside on Thursday 18 February, both easy, then the charity ride, 100 km, on **Saturday 20 February**.
 - **Saturday 6 March:** check in and pick what's next.
 
@@ -36,7 +36,7 @@ Every long ride has the same bail-out: a charged phone and someone who knows you
 We start easy. This week is for getting ready:
 1. **Tuesday 8 December:** ten minutes on the road bike: tyres, brakes, gears, so Thursday's ride and the test ride don't end at the roadside. If anything's off, book it into a shop now.
 2. **Thursday 10 December:** 45 minutes outside, easy, to get the feel of the road again.
-3. **Friday 11 December:** 20 minutes to pick the test-ride route with a turn-back point and put the January Saturdays in the diary, so week 1 starts without a decision to make.
+3. **Friday 11 December:** 20 minutes to pick the test-ride route with a turn-back point, so week 1 starts without a decision to make.
 
 Wednesday's trainer session carries on.
 
@@ -80,7 +80,7 @@ Check in after each Saturday ride: how far, how it felt, anything that hurt or w
 
 - **Saturday 6 February:** 70–80 km on hilly roads, eating as you go.
 - **Saturday 13 February:** 80–90 km, with climbs like the route's.
-- **Saturday 20 February:** dress rehearsal, 90–100 km, same bike, kit, food and start time as the day.
+- **Saturday 20 February:** dress rehearsal, 90–100 km, with climbs like the route's, same bike, kit, food and start time as the day.
 - **Week of 22 February:** easy week: 60 minutes on the trainer on Wednesday 24 February and 45 minutes outside on Thursday 25 February, both easy, then the 100 km on **Saturday 27 February**.
 - **Saturday 13 March:** check in and pick what's next.
 

@@ -41,7 +41,7 @@ Everyone else, whether they pick indoor sessions as they go or ride outside, get
 - **Before the 50–60 km rung:** all easy. A rider with three or more of these rides a week makes one of them steady from the 30–40 km rung: about an hour, with 20–30 minutes steady in the middle. It's the last one in the week (Cycling UK's Sunday ride).
 - **From the week of their first 50–60 km long ride (the Monday-to-Sunday week it falls in; week 1, if they start there) to the 80–90 km rung:** the first of these rides in the week (Cycling UK's Tuesday) adds a few short harder efforts, said in words, not as sets. With three or more rides, the last one stays steady. The rest are easy.
 - **Dress-rehearsal week:** as the week before, without the steady ride.
-- **Easy week:** two short easy rides, 60 and 45 minutes (shorter if their slot is), on the first two of their days.
+- **Easy week:** two short easy rides, 60 and 45 minutes (shorter if their slot is), on the first two of their days; one, if they have only one.
 - **Which days count:** the rides they do now, plus any other slot they've offered for riding. If one of their current rides has no day, `rules.md` (rule 1, "Their slots") says where it goes: ask once, then place it and say so.
 
 ## How this planner uses it (the planner's method, not Cycling UK's)
