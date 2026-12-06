@@ -23,7 +23,7 @@ Three short exchanges. The first two are two riders with the same goal and the s
 Keep Wednesday's trainer session, picking your app's easy endurance rides, and ride Thursday's 45 minutes outside at an easy pace. From Wednesday 13 January, in the week of your first 50–60 km ride, Wednesday's session gets a few short harder efforts.
 
 - **Saturday 9 January:** test ride, 40–50 km outside, easy, eating and drinking as you go. It decides where you join.
-- **Saturday 16 January:** 50–60 km with your first proper climb, eating and drinking as you go.
+- **Saturday 16 January:** 50–60 km with your first climb like the route's, eating and drinking as you go.
 - **Saturday 23 January:** 60–70 km, with climbs like the route's.
 - **Saturday 30 January:** 70–80 km, with climbs like the route's.
 - **Saturday 6 February:** 80–90 km, with climbs like the route's.
@@ -78,7 +78,7 @@ Check in after each Saturday ride: how far, how it felt, anything that hurt or w
 
 **Planner:** No, never double up. Your plan had no spare week, so everything moves back a week, ride day included:
 
-- **Saturday 6 February:** 70–80 km on hilly roads, eating as you go.
+- **Saturday 6 February:** 70–80 km with climbs like the route's, eating as you go.
 - **Saturday 13 February:** 80–90 km, with climbs like the route's.
 - **Saturday 20 February:** dress rehearsal, 90–100 km, with climbs like the route's, same bike, kit, food and start time as the day.
 - **Week of 22 February:** easy week: 60 minutes on the trainer on Wednesday 24 February and 45 minutes outside on Thursday 25 February, both easy, then the 100 km on **Saturday 27 February**.
@@ -91,4 +91,4 @@ Every long ride keeps the same bail-out: a charged phone and someone who knows y
 This week:
 1. **Wednesday 3 February:** your trainer session as usual, with a few short harder efforts.
 2. **Thursday 4 February:** 45 minutes outside, easy.
-3. **Saturday 6 February:** 70–80 km on hilly roads, eating as you go.
+3. **Saturday 6 February:** 70–80 km with climbs like the route's, eating as you go.
