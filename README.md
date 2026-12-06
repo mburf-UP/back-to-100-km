@@ -2,7 +2,7 @@
 
 A planner for one New Year goal: **riding 100 km outdoors again after a break.** It's for riders who have done 100 km before (or come close) and stopped, for months or years, and want to get back to it. Maybe you've been on an indoor trainer all winter; maybe you haven't touched the bike since. If you've never ridden close to 100 km, the planner points you to the free first-100 km plan its own ladder comes from.
 
-Put this folder in a Claude project and Claude becomes the planner. It asks where you're starting from, how much time you really have, what the ride is like and what got in the way last time. Then it tells you whether your date is realistic and what you still have to prove outdoors, shows you every week from the start to ride day, and gives you three things to do this week. Say "the new year" in December and the build starts on the first Monday of January (later if snow or ice keeps you off the road), with this week spent getting ready. It asks how often you want to check in, and picks up from there each time you come back.
+Put this folder in a Claude project and Claude becomes the planner. It asks where you're starting from, how much time you really have, what the ride is like and what got in the way last time. Then it tells you whether your date is realistic and what you still have to prove outdoors, shows you every week from the start to ride day, and gives you three things to do this week. Say "the new year" in December and the build starts on the first Monday of January (later if snow or ice keeps you off the road), with this week spent getting ready (and, if you haven't ridden outside since the break, a first short ride). It asks how often you want to check in, and picks up from there each time you come back.
 
 ## How to start
 

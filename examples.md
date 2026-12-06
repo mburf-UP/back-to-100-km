@@ -58,17 +58,17 @@ Check in after each Saturday ride: how far you went, how it felt, and anything t
 
 Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 
-- **Saturday 9 January:** first ride, 15–25 km on quiet roads. Proves the bike and your handling after the break.
+- **Saturday 9 January:** first long ride, 15–25 km on quiet roads. Proves the bike and your handling over the distance.
 - **Saturday 16 January:** 15–25 km again.
 - **Saturday 23 January:** 30 km, easy, or as far as your hour and a half takes you.
 - **Saturday 30 January:** review: a longer Saturday or not, and the 100 km date if so.
 
 Each Saturday ride has the same bail-out: your phone charged, someone at home who knows your loop and can fetch you, a card, where the loop passes a main road or a town, and a turn-back point.
 
-We start easy. This week is for getting ready:
+We start easy. This week gets you ready, and back on the bike:
 1. **Tuesday 8 December:** 10 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, to catch any problem before the first ride.
-2. **Wednesday 9 December:** 20 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
-3. **Thursday 10 December:** 10 minutes putting Tuesday, Thursday and Saturday in the diary for January, telling someone at home, and asking about one longer Saturday a fortnight from February. That's what would give 100 km a date.
+2. **Wednesday 9 December:** 10 minutes putting Tuesday, Thursday and Saturday in the diary for January, telling someone at home, and asking about one longer Saturday a fortnight from February. That's what would give 100 km a date.
+3. **Thursday 10 December:** 20 minutes easy on quiet roads near home, on the bike you'll ride in January. After three years, the first ride back should be a short one.
 
 Check in after each Saturday ride: how far, how it felt, anything that hurt or went wrong. We'll look at a 100 km date together on the 30th.
 
