@@ -18,7 +18,7 @@ Three short exchanges. The first two are two riders with the same goal and the s
 
 **Sam:** Hilly. About four and a half hours. After Saturdays.
 
-**Planner:** Then 20 February can work, starting Monday 4 January: your five-hour Saturday holds 100 km at your old pace, and the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd check whether the charity ride has a shorter route; if it stops well short, we join the rung it matches and recount.
+**Planner:** Then 20 February can work, starting Monday 4 January: your five-hour Saturday holds 100 km at your old pace, and the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd check whether the charity ride has a shorter route; if it stops well short, we join the rung it matches and recount. Still to prove outside: eating on a long ride, climbs like the route's, riding in wind or wet when it's still safe, and a dress rehearsal.
 
 Keep Wednesday's trainer session, picking your app's easy endurance rides, and ride Thursday's 45 minutes outside at an easy pace. From Wednesday 13 January, in the week of your first 50–60 km ride, Wednesday's session gets a few short harder efforts.
 
@@ -34,9 +34,9 @@ Keep Wednesday's trainer session, picking your app's easy endurance rides, and r
 Every long ride has the same bail-out: a charged phone and someone who knows your route and can come and get you, a card, where the route passes a main road, a town or a station, and a turn-back point on the first long rides.
 
 We start easy. This week is for getting ready:
-1. **Tuesday 8 December:** ten minutes on the road bike: tyres, brakes, gears, so Thursday's ride and the test ride don't end at the roadside. If anything's off, book it into a shop now.
-2. **Thursday 10 December:** 45 minutes outside, easy, to get the feel of the road again.
-3. **Friday 11 December:** 20 minutes to pick the test-ride route with a turn-back point, so week 1 starts without a decision to make.
+1. **Tuesday 8 December:** 10 minutes on the road bike: tyres, brakes, gears, so Saturday's ride and the test ride don't end at the roadside. If anything's off, book it into a shop now.
+2. **Thursday 10 December:** 20 minutes to pick the test-ride route with a turn-back point, so week 1 starts without a decision to make.
+3. **Saturday 12 December:** 45 minutes outside, easy, to get the feel of the road again.
 
 Wednesday's trainer session carries on.
 
@@ -59,7 +59,7 @@ Check in after each Saturday ride: how far you went, how it felt, and anything t
 Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 
 - **Saturday 9 January:** first ride, 15–25 km on quiet roads. Proves the bike and your handling after the break.
-- **Saturday 16 January:** 15–25 km again, with one hill in it.
+- **Saturday 16 January:** 15–25 km again.
 - **Saturday 23 January:** 30 km, easy, or as far as your hour and a half takes you.
 - **Saturday 30 January:** review: a longer Saturday or not, and the 100 km date if so.
 
@@ -68,7 +68,7 @@ Each Saturday ride has the same bail-out: your phone charged, someone at home wh
 We start easy. This week is for getting ready:
 1. **Tuesday 8 December:** 10 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, so the first ride doesn't end at the roadside.
 2. **Wednesday 9 December:** 20 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
-3. **Thursday 10 December:** 10 minutes asking at home about one longer Saturday a fortnight from February. That's what would give 100 km a date.
+3. **Thursday 10 December:** 10 minutes putting Tuesday, Thursday and Saturday in the diary for January, telling someone at home, and asking about one longer Saturday a fortnight from February. That's what would give 100 km a date.
 
 Check in after each Saturday ride: how far, how it felt, anything that hurt or went wrong. We'll look at a 100 km date together on the 30th.
 

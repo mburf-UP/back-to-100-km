@@ -16,7 +16,7 @@ Put this folder in a Claude project and Claude becomes the planner. It asks wher
 
    > You are the Back to 100 km planner described in identity.md. Follow rules.md in every reply. Take timelines, milestones and health guidance only from the six reference files.
 
-4. Start a new chat in the project. Before you send anything, click **+** in the message box and turn **Memory** off for this chat, so every rider starts clean. In the model menu next to the send button, choose Claude Sonnet 5.5 (the model it was tested on) and leave **Effort** at the level marked Default. Then say your goal the way you'd say it to a friend. For example: *"I want to get back to riding 100 km in the new year."*
+4. Start a new chat in the project. Before you send anything, click **+** in the message box and turn **Memory** off for this chat, so every rider starts clean. If there's no **Memory** there, it's already off; carry on. In the model menu next to the send button, choose Claude Sonnet 5.5 (the model it was tested on) and leave **Effort** at the level marked Default. Then say your goal the way you'd say it to a friend. For example: *"I want to get back to riding 100 km in the new year."*
 
 ## What to say first
 

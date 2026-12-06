@@ -2,7 +2,7 @@
 
 ## The ladder (Cycling UK)
 
-Cycling UK's free "10-week training plan for a 100km ride" builds the long weekend ride like this. It says it is for riders who are "new to cycling or have been doing it occasionally for a while", and it says it builds in "two to three rest days per week". Its own week-by-week schedule has four in the weeks with no Sunday ride (weeks 1, 2, 9 and 10) and three in the rest (next section).
+Cycling UK's free "10-week training plan for a 100km ride" builds the long weekend ride like this. It says it is for riders who are "new to cycling or have been doing it occasionally for a while", and it says it builds in "two to three rest days per week". Its week-by-week schedule marks Monday, Wednesday and Friday as rest days every week (next section).
 
 | Week | Long ride (easy effort) |
 |---|---|
