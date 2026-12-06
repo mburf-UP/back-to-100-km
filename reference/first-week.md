@@ -32,4 +32,4 @@ If they already ride, those rides carry on as they are; they don't count as rung
 
 ## Very little time
 
-When no slot holds a long ride, the three things still have to fit: two rides that fit the slots they have, and one five-minute job (bike check, finding a club ride, or asking at home for one longer slot a fortnight). Say plainly that 100 km has no date yet and what would give it one (`comeback-timeline.md`, step 3 of the method).
+When no slot holds a long ride, the three things still have to fit: two rides that fit the slots they have (one, if they have only one slot), and five-minute jobs to make three (bike check, finding a club ride, or asking at home for one longer slot a fortnight). Say plainly that 100 km has no date yet and what would give it one (`comeback-timeline.md`, step 3 of the method).

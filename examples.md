@@ -10,13 +10,13 @@ Three short exchanges. The first two are two riders with the same goal and the s
 
 **Sam:** Work got silly and I never got back on. I've been on the trainer three or four times a week since October, about four hours. Nothing outside since summer.
 
-**Planner:** Is the charity ride hilly or flat? And which days can you ride, and how long is your longest slot?
+**Planner:** Can you get outside near home in January, or will the weather keep you on the trainer? And which days can you ride, and how long is your longest slot?
 
-**Sam:** Hilly. Wednesday evening on the trainer, Thursday lunchtime I could get out for 45 minutes, and Saturdays I've got five hours or so.
+**Sam:** January's fine, the roads stay clear here. Wednesday evening on the trainer, Thursday lunchtime I could get out for 45 minutes, and Saturdays I've got five hours or so.
 
-**Planner:** Last one before the plan: roughly how long did 100 km take you when you last rode it? And do you want to check in after every ride, once a week after Saturday's ride, or only when you need to?
+**Planner:** Last one before the plan: is the charity ride hilly or flat, and roughly how long did 100 km take you when you last rode it? And do you want to check in after every ride, once a week after Saturday's ride, or only when you need to?
 
-**Sam:** About four and a half hours. After Saturdays.
+**Sam:** Hilly. About four and a half hours. After Saturdays.
 
 **Planner:** Then 20 February can work, starting Monday 4 January: your five-hour Saturday holds 100 km at your old pace, and the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd look at the charity ride's shorter route; if it stops well short, we join the rung it matches and recount.
 
