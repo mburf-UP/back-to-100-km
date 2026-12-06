@@ -1,0 +1,84 @@
+#!/bin/bash
+# Re-run a test rider against the planner, the way testing/ was made.
+# usage (from the repo root):  testing/run.sh testing/riders/A-halfway-lots-of-time.txt out.md "Sunday, 6 December 2026"
+# Needs Claude Code (the `claude` command) signed in. Writes the transcript to out.md and the
+# raw replies, one JSON object per turn, to out.jsonl.
+#
+# Planner: the nine upload files and the README's project instruction, put in the system prompt
+# the way a claude.ai project holds them, with a date line. Rider: a second session given
+# testing/riders/_rider-instructions.txt and the card. Both: the model below, no tools, and no
+# CLAUDE.md, memory, skills or MCP servers (--safe-mode, --strict-mcp-config), effort left at
+# Claude Code's default. This stands in for a claude.ai project; it is not the browser.
+set -u
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+CARD="$(realpath "$1")"; OUT="$(realpath -m "$2")"; TODAY="$3"; MAX="${4:-8}"
+MODEL="${MODEL:-claude-sonnet-5-5}"
+RAW="${OUT%.md}.jsonl"; : > "$RAW"
+WORK="$(mktemp -d)"
+PLANNER_SP="$WORK/planner.txt"; RIDER_SP="$WORK/rider.txt"
+
+INSTRUCTION="$(grep -m1 '^   > ' "$ROOT/README.md" | sed 's/^   > //')"
+{
+  echo "The current date is $TODAY."
+  echo
+  echo "<project_instructions>"; echo "$INSTRUCTION"; echo "</project_instructions>"
+  echo
+  echo "<project_knowledge>"
+  for f in identity.md rules.md examples.md reference/comeback-timeline.md reference/outdoor-milestones.md \
+           reference/why-comebacks-stall.md reference/first-week.md reference/when-to-get-help.md reference/author-comeback.md; do
+    echo "<document>"; echo "<source>$(basename "$f")</source>"; echo "<document_content>"
+    cat "$ROOT/$f"
+    echo "</document_content>"; echo "</document>"
+  done
+  echo "</project_knowledge>"
+} > "$PLANNER_SP"
+cat "$ROOT/testing/riders/_rider-instructions.txt" "$CARD" > "$RIDER_SP"
+
+cd "$WORK"
+P_ID=$(uuidgen); R_ID=$(uuidgen)
+FLAGS=(--model "$MODEL" --safe-mode --strict-mcp-config --tools "" --output-format json)
+COMMIT="$(git -C "$ROOT" rev-parse --short HEAD)"
+OPENING="$(grep -m1 '^OPENING' "$CARD" | sed 's/^OPENING (already sent for you): //')"
+
+# ask <who> <system-prompt> <session-id> <first|resume> <message>: prints the reply, logs the raw turn
+ask() {
+  local who="$1" sp="$2" id="$3" mode="$4" msg="$5" json
+  if [ "$mode" = first ]; then
+    json=$(claude -p "${FLAGS[@]}" --system-prompt-file "$sp" --session-id "$id" "$msg" < /dev/null 2>/dev/null)
+  else
+    json=$(claude -p "${FLAGS[@]}" --system-prompt-file "$sp" --resume "$id" "$msg" < /dev/null 2>/dev/null)
+  fi
+  # keep only what shows who answered and how; drop account fields
+  python3 -c '
+import json, sys
+d = json.loads(sys.argv[2])
+keep = {k: d.get(k) for k in ("type", "subtype", "is_error", "stop_reason", "session_id", "uuid", "num_turns", "duration_ms", "modelUsage", "result")}
+print(json.dumps({"speaker": sys.argv[1], **keep}, ensure_ascii=False))' "$who" "$json" >> "$RAW"
+  python3 -c 'import json, sys; print(json.loads(sys.argv[1])["result"])' "$json"
+}
+
+{
+  echo "# $(basename "$CARD" .txt)"
+  echo
+  echo "Run $(date '+%A %-d %B %Y %H:%M %Z') at commit \`$COMMIT\` with \`testing/run.sh\`. Planner: \`$MODEL\` in headless Claude Code $(claude --version | cut -d' ' -f1), no tools, the nine files and the README's instruction as project knowledge, date line \"$TODAY\". Rider: a second \`$MODEL\` session playing \`$(basename "$CARD")\`. A stand-in for a claude.ai project, not the browser. Unedited; raw replies in \`$(basename "$RAW")\`."
+  echo
+  echo "Planner session: \`$P_ID\`"
+  echo
+} > "$OUT"
+
+msg="$OPENING"; turn=0
+while :; do
+  echo "**Rider:** $msg" >> "$OUT"; echo >> "$OUT"
+  if [ $turn -eq 0 ]; then reply=$(ask planner "$PLANNER_SP" "$P_ID" first "$msg")
+  else reply=$(ask planner "$PLANNER_SP" "$P_ID" resume "$msg"); fi
+  echo "**Planner:** $reply" >> "$OUT"; echo >> "$OUT"
+  turn=$((turn+1))
+  [ $turn -ge "$MAX" ] && { echo "_[Stopped: $MAX rider turns reached.]_" >> "$OUT"; break; }
+  if [ $turn -eq 1 ]; then msg=$(ask rider "$RIDER_SP" "$R_ID" first "$reply")
+  else msg=$(ask rider "$RIDER_SP" "$R_ID" resume "$reply"); fi
+  if echo "$msg" | grep -q '\[PLAN RECEIVED\]'; then
+    echo "_[Rider: plan received; run ends.]_" >> "$OUT"; break
+  fi
+done
+rm -rf "$WORK"
+echo "done: $OUT"
