@@ -46,7 +46,7 @@ Every number in `reference/` names its source. The planner's own method for join
 
 ## How it was tested
 
-Two made-up riders with the same goal and the same 100 km ride on Saturday 27 March 2027. One rides indoors, has already done 55 km outside and has all of Saturday free. The other has been off the bike for years and has two hours on a Sunday. The first gets a plan that starts at 50–60 km. The second is told plainly that the date doesn't fit their time, and gets a 30–40 km first goal, what would keep the date, and what to do if it can't.
+Two made-up riders with the same goal and the same 100 km ride on Saturday 27 March 2027. One rides indoors, has already done 55 km outside and has all of Saturday free. The other has been off the bike for years and has two hours on a Sunday. The first gets a plan that starts at 50–60 km. The second is told plainly that the date doesn't fit their time, and gets a 30–40 km first goal and the latest a longer Sunday could start to keep the date.
 
 Each rider was run twice in fresh sessions. All four conversations are in [`testing/`](testing/), unedited, with the raw replies and the script that ran them: Claude Sonnet 5.5 in headless Claude Code 2.1.337, with no effort flag passed, no tools, these nine files, at commit `78a86c1`. That's a close stand-in for a claude.ai project, not the browser itself: the browser's memory settings, its Default effort and the time setup takes weren't tested. The builder also played it himself in claude.ai as three different riders; those conversations aren't included.
 

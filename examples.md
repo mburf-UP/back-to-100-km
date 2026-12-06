@@ -18,7 +18,7 @@ Three short exchanges. The first two are two riders with the same goal and the s
 
 **Sam:** Hilly. About four and a half hours. After Saturdays.
 
-**Planner:** Then 20 February can work, starting Monday 4 January: your five-hour Saturday holds 100 km at your old pace, and the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd check whether the charity ride has a shorter route; if it stops well short, we join the rung it matches and recount. Still to prove outside: eating on a long ride, climbs like the route's, riding in wind or wet when it's still safe, and a dress rehearsal.
+**Planner:** Then Saturday 20 February can work, starting Monday 4 January: your five-hour Saturday holds 100 km at your old pace, and the trainer means you can start with a test ride rather than the bottom rung. If the test feels comfortable the 20th holds, with no spare week; if it's close, you repeat it and ride day moves to Saturday 27 February at the earliest, so we'd check whether the charity ride has a shorter route; if it stops well short, we join the rung it matches and recount. Still to prove outside: the first ride outside since summer, eating on a long ride, climbs like the route's, riding in wind or wet when it's still safe, and a dress rehearsal.
 
 Keep Wednesday's trainer session, picking your app's easy endurance rides, and ride Thursday's 45 minutes outside at an easy pace. From Wednesday 13 January, in the week of your first 50–60 km ride, Wednesday's session gets a few short harder efforts.
 
@@ -89,6 +89,6 @@ There's still no spare week, so another missed week would move ride day again. I
 Every long ride keeps the same bail-out: a charged phone and someone who knows your route and can come and get you, a card, where the route passes a main road, a town or a station, and a turn-back point.
 
 This week:
-1. **Wednesday 3 February:** your trainer session as usual, with a few short harder efforts.
+1. **Wednesday 3 February:** your hour on the trainer, with a few short harder efforts.
 2. **Thursday 4 February:** 45 minutes outside, easy.
 3. **Saturday 6 February:** 70–80 km with climbs like the route's, eating as you go.
