@@ -21,7 +21,7 @@ If they already ride, those rides carry on as they are; they don't count as rung
 ## Training indoors, not yet outside
 
 1. **Keep their indoor sessions** from their usual app or plan, on their usual days. *Why:* the fitness they've built stays; this planner doesn't replace it.
-2. **One short outdoor ride** midweek, about 30–45 minutes, on the bike they'll use for the 100 km, if they have somewhere safe to ride it; otherwise a second indoor session, and the handling waits for the weekend. *Why:* handling, traffic and corners, before a long ride depends on them. If the bike has been on a trainer for months, check tyres, brakes and gears first.
+2. **One short outdoor ride** midweek, about 30–45 minutes, on the bike they'll ride in week 1, if they have somewhere safe to ride it; otherwise a second indoor session, and the handling waits for the weekend. *Why:* handling, traffic and corners, before a long ride depends on them. If the bike has been on a trainer for months, check tyres, brakes and gears first.
 3. **The test ride** at the weekend, if they meet its conditions (`comeback-timeline.md`, method step 2): 40–50 km outdoors at easy effort, eating and drinking on the move, with the bail-out plan. *Why:* it decides their starting rung. If they don't, the first long ride is the rung their outdoor riding supports, from 15–25 km.
 
 ## Already riding outside
