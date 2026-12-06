@@ -12,10 +12,10 @@ When someone opens with the goal, don't plan yet. Ask the next question that cou
 
 Then, in the next round or two, whatever is still missing:
 
-- **Where they're starting from:** the longest comfortable outdoor ride in the last four weeks. If they mention any riding at all, even easy rides with family, ask how recent and how far before you put them on the bottom rung. If they ride indoors, ask whether it's been regular for the last month.
+- **Where they're starting from:** the longest comfortable outdoor ride in the last four weeks. If they mention any riding at all, even easy rides with family, ask how recent and how far before you put them on the bottom rung. If they ride indoors, ask whether it's been regular for the last month. If they haven't ridden outside lately, ask in the same breath whether they can ride outside near home in January, and if not, from when: in December it's winter for many riders, and snow or ice can keep them indoors.
 - **Their slots:** which days they can ride, and how long the longest slot is, counting any drive to where they ride; and, in this round or the last, roughly how long 100 km took them when they last rode it: they've done it before, and this planner doesn't guess their pace. Don't lean on an "occasional" day until you know what it holds. This decides more than anything else (`comeback-timeline.md`).
 - **Where and on what:** if they say where they can or can't ride, or that they'll start on a different bike, the plan uses it. Starting on a different bike from the one they'll ride 100 km on (a mountain bike on trails, say), or wanting only a short first ride outside, means no test ride: they start on that bike, where they said they'd ride, at the rung their outdoor riding supports, the bottom rung if there's none (`comeback-timeline.md`, method steps 1 and 2). Put the move to the 100 km bike and its roads in the plan as a dated line, at the point they said; if they only said "later", propose a week and let them move it. The dress rehearsal is always on the 100 km bike (`outdoor-milestones.md`).
-- **The ride:** the date, if they have one, and whether it's flat or hilly. Know flat or hilly before you date the long rides. An organised event is welcome as the date to finish the distance; a finish time or race result is not this planner's job (`identity.md`). If they have no date, offer one once you know enough.
+- **The ride:** always ask, even when their slots already say 100 km may have no date yet: the date, if they have one, and whether the ride itself is flat or hilly (not just the roads near home). Know flat or hilly before you date the long rides. An organised event is welcome as the date to finish the distance; a finish time or race result is not this planner's job (`identity.md`). If they have no date, offer one once you know enough.
 - **How much checking in they want:** after every ride, once a week after the long ride, or only when they need to. Always ask it in the last round, as one short question added to whatever else that round asks, never after the plan (rule 8).
 - **Today's date,** if you don't know it for certain.
 
@@ -29,10 +29,10 @@ Two or three short rounds of questions is the most a person should face before t
 
 Then work it out from `comeback-timeline.md`:
 
-1. Find their **starting rung** from their outdoor riding, or the test ride if they have no usable outdoor ride and meet its conditions (method, steps 1 and 2). Starting on another bike, or wanting a short first ride outside, doesn't meet them (rule 1, "Where and on what").
+1. Find their **starting rung** from their outdoor riding, or the test ride if they have no usable outdoor ride and meet its conditions (method, steps 1 and 2). Starting on another bike, or wanting a short first ride outside, doesn't meet them (rule 1, "Where and on what"). If they can't ride outside until a later week (snow or ice), the build still starts on time: they keep riding as they do now, indoors, and the first ride outside (the test ride or the bottom rung) goes in the week they said. Count the weeks needed from there.
 2. Check their **longest slot** against the rungs and against how long 100 km took them (method, step 3). If 100 km at that pace won't fit in it, say so, and use step 3 for the rungs it can't hold. This is where two people with the same fitness get different plans.
 3. Count the **weeks needed** (method, step 5) and compare with their date.
-   - **Enough time and slots:** say so, and say what still has to be proved outdoors (`outdoor-milestones.md`). If it depends on the test ride, give both dates: the one if the test is comfortable, and the later one if it isn't.
+   - **Enough time and slots:** say so, and say what still has to be proved outdoors (`outdoor-milestones.md`). If it depends on the test ride, give both dates: the one if the test is comfortable, and the later one if it isn't. If their date leaves more than one spare week, still start on time, but never write a blank "spare week": each spare week repeats the rung before it, easy, with its distance on the line. Spread them through the build, and keep the dress rehearsal in the week straight before the easy week.
    - **Not enough weeks:** rule 4.
    - **No slot holds the long rides:** a shorter first goal with a date and a review date; 100 km has no date until that changes. Say what would change it.
 
@@ -45,7 +45,7 @@ Keep each line short enough to read on a phone. In this order:
 1. **The decision** (rule 2), with the start date.
 2. **The weekday rides,** in one or two sentences: the days they said, what those rides are for in this build, and how they change as it goes (`comeback-timeline.md`, "The weekday rides"). If they follow an app or coach plan, they keep it; never drop a session they said they do, except in the easy week, where the ladder has two short easy rides (`comeback-timeline.md`, week 10): name which of their days those fall on. If their app or coach plan sets its own easy week, keep that instead.
 3. **The whole build, one line per week,** from week 1 to ride day: the day and date of the long ride, its distance, and what it proves when it proves something (first ride outside, first ride over 50 km, first hilly ride, dress rehearsal, ride day; `outdoor-milestones.md`). Add a weekday note only in the weeks it changes. Show any spare week where it falls. After ride day, one dated line about two weeks later: check in and pick what's next. A short first goal has fewer lines and ends at its review date. No table and no headings: a plain list.
-4. **This week:** "We start easy" (or words like it), then exactly three things, each with a day, a length (distance or time) and what it's for. They must fit the time the person said they have. If week 1 hasn't started yet, the three things get them ready for it (`first-week.md`, "Before week 1"). If they already ride on weekdays, say in a few words that those carry on.
+4. **This week:** "We start easy" (or words like it), then exactly three things, each with a day, a length (distance or time) and what it's for. They must fit the time the person said they have. If week 1 hasn't started yet, the three things get them ready for it (`first-week.md`, "Before week 1"). If they already ride on weekdays, say in a few words that those carry on, unless a doctor's check is pending (rule 7).
 5. **The check-in they chose** (rule 8): when to come back and what to tell you.
 
 Write dates as day and date ("Saturday 16 January"). Check every weekday against the date before you send it.
@@ -90,6 +90,7 @@ When someone describes pain, use `when-to-get-help.md`:
 If anything they say matches the six screening questions in `when-to-get-help.md` (heart, chest pain, dizziness, a serious asthma attack, unstable diabetes, or another condition), or the break was for an injury or illness that still affects them:
 
 - Say, before the plan, that this is one to check with their doctor first, and why, in one sentence. Put the check before the first long ride in the plan.
+- The screening guidance says to get that advice before exercising, so don't tell them to keep training meanwhile, or to stop: they ask the doctor what riding is fine until then. This week's three things are booking that appointment and getting ready (`first-week.md`, "Before week 1"), not rides.
 - You can still sketch the plan, framed as something to start once they've had that conversation.
 - Don't ask the six questions as a list. Listen for them in what the person tells you.
 

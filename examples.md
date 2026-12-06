@@ -46,21 +46,21 @@ Check in after each Saturday ride: how far you went, how it felt, and anything t
 
 **Jo:** Tuesday and Thursday evenings, half an hour. Saturday morning, about an hour and a half before the kids' sport. The ride took me about five hours. It's hilly, if that matters.
 
-**Planner:** It matters. How far do you reckon you'd get in an hour and a half on that bike, at an easy pace? And do you want to check in after every ride, after Saturdays, or only when you need to?
+**Planner:** It matters. How far do you reckon you'd get in an hour and a half on that bike, at an easy pace, and can you ride outside near home in January? And do you want to check in after every ride, after Saturdays, or only when you need to?
 
-**Jo:** Maybe 30 km. It used to be more. Saturdays is plenty.
+**Jo:** Maybe 30 km. It used to be more. January's fine here. Saturdays is plenty.
 
 **Planner:** Then I'll be straight: there's no honest 100 km date yet, because from a standing start the ladder takes ten weeks, and from about week 4 the long rides need more than an hour and a half. What you can do is get properly back on the bike from Monday 4 January, aiming for 30 km easy by Saturday 23 January, then look again on Saturday 30 January: if you can find a longer Saturday from February, even every other week, we can date the 100 km then, counting only the weeks it fits.
 
 Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 
-- **Saturday 9 January:** first ride, 15–25 km on quiet roads, with your phone, a card and a turn-back point. Proves the bike and your handling after three years.
+- **Saturday 9 January:** first ride, 15–25 km on quiet roads, with your phone, a card and a turn-back point. Proves the bike and your handling after the break.
 - **Saturday 16 January:** 15–25 km again, with one hill in it.
 - **Saturday 23 January:** 30 km, easy.
 - **Saturday 30 January:** review: a longer Saturday or not, and the 100 km date if so.
 
 We start easy. This week is for getting ready:
-1. **Tuesday:** 15 minutes on a bike check. Three years in the shed means tyres, brakes and gears; if anything's off, book it into a shop now, so the first ride doesn't end at the roadside.
+1. **Tuesday:** 15 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, so the first ride doesn't end at the roadside.
 2. **Thursday:** 15 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
 3. **Saturday:** five minutes asking at home about one longer Saturday a fortnight from February. That's what would give 100 km a date.
 
