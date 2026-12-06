@@ -33,10 +33,10 @@ Keep Wednesday's trainer session, picking your app's easy endurance rides, and r
 
 Every long ride has the same bail-out: a charged phone and someone who knows your route and can come and get you, a card, where the route passes a main road, a town or a station, and a turn-back point on the first long rides.
 
-We start easy. This week is for getting ready:
-1. **Tuesday 8 December:** 10 minutes on the road bike: tyres, brakes, gears, to catch any problem before Saturday's ride and the test ride. If anything's off, book it into a shop now.
-2. **Thursday 10 December:** 20 minutes to pick the test-ride route with a turn-back point, so week 1 starts without a decision to make.
-3. **Saturday 12 December:** 45 minutes outside, easy, to get the feel of the road again.
+We start easy. This week gets you ready, and back on the road:
+1. **Tuesday 8 December:** 10 minutes on the road bike: tyres, brakes, gears, to catch any problem before Thursday's ride and the test ride. If anything's off, book it into a shop now.
+2. **Thursday 10 December:** 30 minutes outside at lunchtime, easy, to get the feel of the road again. The first ride outside since summer should be a short one.
+3. **Friday 11 December:** 10 minutes putting Saturdays, Wednesday evenings and Thursday lunchtimes in the diary for January, and telling someone at home.
 
 Wednesday's trainer session carries on.
 
@@ -68,7 +68,7 @@ Each Saturday ride has the same bail-out: your phone charged, someone at home wh
 We start easy. This week gets you ready, and back on the bike:
 1. **Tuesday 8 December:** 10 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, to catch any problem before the first ride.
 2. **Wednesday 9 December:** 10 minutes putting Tuesday, Thursday and Saturday in the diary for January, telling someone at home, and asking about one longer Saturday a fortnight from February. That's what would give 100 km a date.
-3. **Thursday 10 December:** 20 minutes easy on quiet roads near home, on the bike you'll ride in January. After three years, the first ride back should be a short one.
+3. **Thursday 10 December:** 20 minutes easy in the evening on quiet roads near home, on the bike you'll ride in January. After three years, the first ride back should be a short one.
 
 Check in after each Saturday ride: how far, how it felt, anything that hurt or went wrong. We'll look at a 100 km date together on the 30th.
 
