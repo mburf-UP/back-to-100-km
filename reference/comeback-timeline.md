@@ -2,7 +2,7 @@
 
 ## The ladder (Cycling UK)
 
-Cycling UK's free "10-week training plan for a 100km ride" builds the long weekend ride like this. It says it is for riders who are "new to cycling or have been doing it occasionally for a while", and it builds in "two to three rest days per week".
+Cycling UK's free "10-week training plan for a 100km ride" builds the long weekend ride like this. It says it is for riders who are "new to cycling or have been doing it occasionally for a while", and it says it builds in "two to three rest days per week". Its own week-by-week schedule has four in the weeks with no Sunday ride (weeks 1, 2, 9 and 10) and three in the rest (next section).
 
 | Week | Long ride (easy effort) |
 |---|---|
@@ -32,7 +32,17 @@ The same plan puts two weekday rides (Tuesday and Thursday) around the Saturday 
 - **Harder:** from week 5, one weekday ride includes short harder efforts: "3 x 5 mins harder effort (you should be out of breath)" in week 5, four in week 6, then "2 x 10 min stints at harder effort" in weeks 7–9.
 - **Easy week (week 10):** two short rides "at easy pace", 60 and 45 minutes.
 
-How this planner uses it (its method, not Cycling UK's): a rider who already follows a structured app or coach plan keeps it as it is, on the days they already ride; that comes first. Zwift's Fondo and Gran Fondo plans are examples: Fondo (4 weeks, 2 hrs 51 mins a week) is "either thrashing out a Threshold interval session or battling through a long ride", and Gran Fondo's workouts (8 weeks, 4 hrs 35 mins a week) "are all interval based and long" (Zwift, "Zwift Cycling Training Plans", 8 August 2025). A rider who picks sessions as they go, rather than following a plan, chooses easy endurance sessions for most of them, with one steadier session and, from the 50–60 km rung, one with a few short harder efforts. A rider with no indoor riding uses the shape above on the days they have.
+How this planner uses it (its method, not Cycling UK's): a rider who already follows a structured app or coach plan keeps it as it is, on the days they already ride; that comes first, and the list below doesn't apply to it except in the easy week. Zwift's Fondo and Gran Fondo plans are examples: Fondo (4 weeks, 2 hrs 51 mins a week) is "either thrashing out a Threshold interval session or battling through a long ride", and Gran Fondo's workouts (8 weeks, 4 hrs 35 mins a week) "are all interval based and long" (Zwift, "Zwift Cycling Training Plans", 8 August 2025).
+
+### Which ride does what (the planner's method)
+
+Everyone else, whether they pick indoor sessions as they go or ride outside, gets the same pattern, so the same rider gets the same rides each time. It covers every ride in their week except the long ride, on the days they said, and follows the rung of that week's long ride:
+
+- **Before the 50–60 km rung:** all easy. A rider with three or more of these rides a week makes one of them steady from the 30–40 km rung: about an hour, with 20–30 minutes steady in the middle. It's the last one in the week (Cycling UK's Sunday ride).
+- **From the week of their first 50–60 km long ride (week 1, if they start there) to the 80–90 km rung:** the first of these rides in the week (Cycling UK's Tuesday) adds a few short harder efforts, said in words, not as sets. With three or more rides, the last one stays steady. The rest are easy.
+- **Dress-rehearsal week:** as the week before, without the steady ride.
+- **Easy week:** two short easy rides, 60 and 45 minutes, on the first two of their days.
+- **Which days count:** the rides they do now, plus any other slot they've offered for riding. If it isn't clear whether a slot is one of their current rides or an extra one, ask (`rules.md`, rule 1) rather than guess.
 
 ## How this planner uses it (the planner's method, not Cycling UK's)
 
@@ -49,9 +59,9 @@ The ladder is written for new and occasional riders. A returning rider doesn't a
 5. **Weeks needed.** The starting rung counts as week one of their plan. Count the rungs from there to 90–100 km, add the easy week, and ride day falls at the end of the easy week.
 6. **A hilly route.** From the 50–60 km rung onwards, the long rides include climbs like the ones on the route. The rider who built this planner found real climbs harder than indoor ones (`author-comeback.md`).
 
-## Worked dates (week 1 starting Monday 4 January 2027)
+## Worked dates (an example: today in December 2026, so week 1 starts Monday 4 January 2027)
 
-When the goal is "the new year" and today is in December, week 1 starts here; the December days are for getting ready (`first-week.md`).
+When the goal is "the new year" and today is in December, week 1 starts on the first Monday of January, or at their first ride outside if snow or ice keeps them off the road until later (`rules.md`, rule 2); the December days are for getting ready (`first-week.md`). For another year, work the dates out from today's date.
 
 | Starting point | Weeks needed | Ready to ride 100 km on |
 |---|---|---|

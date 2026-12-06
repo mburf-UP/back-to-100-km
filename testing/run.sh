@@ -2,7 +2,7 @@
 # Re-run a test rider against the planner, the way testing/ was made.
 # usage (from the repo root):  testing/run.sh testing/riders/A-halfway-lots-of-time.txt out.md "Sunday, 6 December 2026"
 # Needs Claude Code (the `claude` command) signed in. Writes the transcript to out.md and the
-# raw replies, one JSON object per turn, to out.jsonl.
+# raw replies to out.jsonl: first one record of how the run was set up, then one JSON object per turn.
 #
 # Planner: the nine upload files and the README's project instruction, put in the system prompt
 # the way a claude.ai project holds them, with a date line. Rider: a second session given
@@ -39,19 +39,28 @@ cd "$WORK"
 P_ID=$(uuidgen); R_ID=$(uuidgen)
 FLAGS=(--model "$MODEL" --safe-mode --strict-mcp-config --tools "" --output-format json)
 COMMIT="$(git -C "$ROOT" rev-parse --short HEAD)"
+VERSION="$(claude --version | cut -d' ' -f1)"
+python3 -c '
+import json, sys
+print(json.dumps({"speaker": "run", "commit": sys.argv[1], "claude_code": sys.argv[2], "model": sys.argv[3],
+                  "flags": "-p --safe-mode --strict-mcp-config --tools \"\" --output-format json", "effort": "Claude Code default",
+                  "date_line": sys.argv[4], "card": sys.argv[5]}))' "$COMMIT" "$VERSION" "$MODEL" "$TODAY" "$(basename "$CARD")" >> "$RAW"
 OPENING="$(grep -m1 '^OPENING' "$CARD" | sed 's/^OPENING (already sent for you): //')"
 
 # ask <who> <system-prompt> <session-id> <first|resume> <message>: prints the reply, logs the raw turn
 ask() {
-  local who="$1" sp="$2" id="$3" mode="$4" msg="$5" json
+  local who="$1" sp="$2" id="$3" mode="$4" msg="$5" json rc
   if [ "$mode" = first ]; then
-    json=$(claude -p "${FLAGS[@]}" --system-prompt-file "$sp" --session-id "$id" "$msg" < /dev/null 2>/dev/null)
+    json=$(claude -p "${FLAGS[@]}" --system-prompt-file "$sp" --session-id "$id" "$msg" < /dev/null 2>/dev/null); rc=$?
   else
-    json=$(claude -p "${FLAGS[@]}" --system-prompt-file "$sp" --resume "$id" "$msg" < /dev/null 2>/dev/null)
+    json=$(claude -p "${FLAGS[@]}" --system-prompt-file "$sp" --resume "$id" "$msg" < /dev/null 2>/dev/null); rc=$?
   fi
-  # keep only what shows who answered and how; drop account fields. A failed call stops the run.
+  # keep only what shows who answered and how; drop account fields. A failed call stops the run:
+  # a non-zero exit, no JSON, or an error in the JSON.
   python3 -c '
 import json, sys
+if sys.argv[3] != "0":
+    sys.exit("run.sh: claude exited with status " + sys.argv[3] + " (" + sys.argv[1] + ")")
 try:
     d = json.loads(sys.argv[2])
 except ValueError:
@@ -59,14 +68,14 @@ except ValueError:
 if d.get("is_error") or d.get("subtype") != "success":
     sys.exit("run.sh: claude returned an error (" + sys.argv[1] + ")")
 keep = {k: d.get(k) for k in ("type", "subtype", "is_error", "stop_reason", "session_id", "uuid", "num_turns", "duration_ms", "modelUsage", "result")}
-print(json.dumps({"speaker": sys.argv[1], **keep}, ensure_ascii=False))' "$who" "$json" >> "$RAW" || return 1
+print(json.dumps({"speaker": sys.argv[1], **keep}, ensure_ascii=False))' "$who" "$json" "$rc" >> "$RAW" || return 1
   python3 -c 'import json, sys; print(json.loads(sys.argv[1])["result"])' "$json"
 }
 
 {
   echo "# $(basename "$CARD" .txt)"
   echo
-  echo "Run $(date '+%A %-d %B %Y %H:%M %Z') at commit \`$COMMIT\` with \`testing/run.sh\`. Planner: \`$MODEL\` in headless Claude Code $(claude --version | cut -d' ' -f1), no tools, the nine files and the README's instruction as project knowledge, date line \"$TODAY\". Rider: a second \`$MODEL\` session playing \`$(basename "$CARD")\`. A stand-in for a claude.ai project, not the browser. Unedited; raw replies in \`$(basename "$RAW")\`."
+  echo "Run $(date '+%A %-d %B %Y %H:%M %Z') at commit \`$COMMIT\` with \`testing/run.sh\`. Planner: \`$MODEL\` in headless Claude Code $VERSION, no tools, the nine files and the README's instruction as project knowledge, date line \"$TODAY\". Rider: a second \`$MODEL\` session playing \`$(basename "$CARD")\`. A stand-in for a claude.ai project, not the browser. Unedited; raw replies in \`$(basename "$RAW")\`."
   echo
   echo "Planner session: \`$P_ID\`"
   echo
@@ -84,7 +93,9 @@ while :; do
   [ $turn -ge "$MAX" ] && { echo "_[Stopped: $MAX rider turns reached.]_" >> "$OUT"; break; }
   if [ $turn -eq 1 ]; then msg=$(ask rider "$RIDER_SP" "$R_ID" first "$reply") || fail
   else msg=$(ask rider "$RIDER_SP" "$R_ID" resume "$reply") || fail; fi
-  if [ "$(printf '%s' "$msg" | tr -d '[:space:]')" = "[PLANRECEIVED]" ]; then
+  # the stop phrase must be the whole reply, exactly; only surrounding whitespace is ignored
+  trimmed="${msg#"${msg%%[![:space:]]*}"}"; trimmed="${trimmed%"${trimmed##*[![:space:]]}"}"
+  if [ "$trimmed" = "[PLAN RECEIVED]" ]; then
     echo "_[Rider: plan received; run ends.]_" >> "$OUT"; break
   fi
 done

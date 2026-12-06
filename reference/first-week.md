@@ -1,10 +1,10 @@
 # The first week that works
 
-The first week has one job: start in a way that's easy to keep (`why-comebacks-stall.md`). Three things, each with a day, a length and a purpose, fitted to the days the rider actually has. These are starting shapes, not scripts: move the days to their diary and size them to their time.
+The first week has one job: start in a way that's easy to keep (`why-comebacks-stall.md`). Three things, each with a day, a length and a purpose, fitted to the days the rider actually has. These are starting shapes, not scripts: move the days to their diary and size them to their time. How long each job takes (10 or 20 minutes, say) is the planner's estimate, not a source's.
 
 ## Before week 1
 
-When the build starts in the new year and today is in December, this week's three things get them ready. This shape is the planner's choice; fit it to their days:
+When the build starts in the new year and today is in December, this week's three things get them ready. This shape is the planner's choice. Put them in this order on the earliest days from tomorrow that they don't already ride (someone who doesn't ride yet can use the slots they gave), each written with its day and date:
 
 1. **Bike check** on the bike they'll ride in week 1: tyres, brakes and gears, and book it into a shop now if anything's wrong. *Why:* the first ride shouldn't end at the roadside.
 2. **The first route:** pick the roads or paths for week 1's long ride, with the bail-out plan (`outdoor-milestones.md`). If they'll drive out to ride, where they'll park. *Why:* week 1 starts without a decision to make.
@@ -32,4 +32,4 @@ If they already ride, those rides carry on as they are; they don't count as rung
 
 ## Very little time
 
-When no slot holds a long ride, the three things still have to fit: two rides that fit the slots they have (one, if they have only one slot), and five-minute jobs to make three (bike check, finding a club ride, or asking at home for one longer slot a fortnight). Say plainly that 100 km has no date yet and what would give it one (`comeback-timeline.md`, step 3 of the method).
+When no slot holds a long ride, the three things still have to fit: two rides that fit the slots they have (one, if they have only one slot), and short jobs to make three, about five minutes each (the planner's estimate) (bike check, finding a club ride, or asking at home for one longer slot a fortnight). Say plainly that 100 km has no date yet and what would give it one (`comeback-timeline.md`, step 3 of the method).

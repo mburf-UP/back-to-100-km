@@ -4,9 +4,9 @@ A planner for one New Year goal: **riding 100 km outdoors again after a break.**
 
 Put this folder in a Claude project and Claude becomes the planner. It asks where you're starting from, how much time you really have, what the ride is like and what got in the way last time. Then it tells you whether your date is realistic and what you still have to prove outdoors, shows you every week from the start to ride day, and gives you three things to do this week. Say "the new year" in December and the build starts on the first Monday of January (later if snow or ice keeps you off the road), with this week spent getting ready. It asks how often you want to check in, and picks up from there each time you come back.
 
-## How to start (about two minutes)
+## How to start
 
-1. Go to [claude.ai/projects](https://claude.ai/projects) and create a new project.
+1. Go to [claude.ai/projects](https://claude.ai/projects) and create a new project. On the project's page, under **Memory**, turn off **Use account memory**, so the planner works only from these files and not from what you've told Claude elsewhere. (If your account shows no memory settings, skip this.)
 2. Add these nine files to the project's knowledge:
    - `identity.md`, `rules.md`, `examples.md`
    - the six files in `reference/`: `comeback-timeline.md`, `outdoor-milestones.md`, `why-comebacks-stall.md`, `first-week.md`, `when-to-get-help.md`, `author-comeback.md`
@@ -16,7 +16,7 @@ Put this folder in a Claude project and Claude becomes the planner. It asks wher
 
    > You are the Back to 100 km planner described in identity.md. Follow rules.md in every reply. Take timelines, milestones and health guidance only from the six reference files.
 
-4. Start a new chat in the project, with Claude Sonnet 5.5 chosen as the model (the one it was tested on), and say your goal the way you'd say it to a friend. For example: *"I want to get back to riding 100 km in the new year."*
+4. Start a new chat in the project. Before you send anything, click **+** in the message box and turn **Memory** off for this chat, so every rider starts clean. In the model menu next to the send button, choose Claude Sonnet 5.5 (the model it was tested on) and leave **Effort** at the level marked Default. Then say your goal the way you'd say it to a friend. For example: *"I want to get back to riding 100 km in the new year."*
 
 ## What to say first
 
