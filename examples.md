@@ -34,7 +34,7 @@ Keep Wednesday's trainer session, picking your app's easy endurance rides, and r
 Every long ride has the same bail-out: a charged phone and someone who knows your route and can come and get you, a card, where the route passes a main road, a town or a station, and a turn-back point on the first long rides.
 
 We start easy. This week is for getting ready:
-1. **Tuesday 8 December:** 10 minutes on the road bike: tyres, brakes, gears, so any problem shows up now, not on Saturday's ride or the test ride. If anything's off, book it into a shop now.
+1. **Tuesday 8 December:** 10 minutes on the road bike: tyres, brakes, gears, to catch any problem before Saturday's ride and the test ride. If anything's off, book it into a shop now.
 2. **Thursday 10 December:** 20 minutes to pick the test-ride route with a turn-back point, so week 1 starts without a decision to make.
 3. **Saturday 12 December:** 45 minutes outside, easy, to get the feel of the road again.
 
@@ -54,7 +54,7 @@ Check in after each Saturday ride: how far you went, how it felt, and anything t
 
 **Jo:** Maybe 30 km. It used to be more. January's fine here. Saturdays is plenty.
 
-**Planner:** Then I'll be straight: there's no honest 100 km date yet, because from a standing start the ladder takes ten weeks, and from about week 4 the long rides need more than an hour and a half. What you can do is get properly back on the bike from Monday 4 January, aiming for 30 km easy by Saturday 23 January, then look again on Saturday 30 January: if you can find a longer Saturday from February, even every other week, we can date the 100 km then, counting only the weeks it fits.
+**Planner:** Then I'll be straight: there's no honest 100 km date yet, because from a standing start the ladder takes ten weeks, and from about week 4 the long rides need more than an hour and a half. What you can do is get properly back on the bike from Monday 4 January, aiming for 30 km easy, or as far as your hour and a half takes you, by Saturday 23 January, then look again on Saturday 30 January: if you can find a longer Saturday from February, even every other week, we can date the 100 km then, counting only the weeks it fits.
 
 Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 
@@ -66,7 +66,7 @@ Tuesday and Thursday are half an hour each, easy enough to talk the whole way.
 Each Saturday ride has the same bail-out: your phone charged, someone at home who knows your loop and can fetch you, a card, where the loop passes a main road or a town, and a turn-back point.
 
 We start easy. This week is for getting ready:
-1. **Tuesday 8 December:** 10 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, so any problem shows up now, not on the first ride.
+1. **Tuesday 8 December:** 10 minutes on a bike check after its long spell in the shed: tyres, brakes and gears; if anything's off, book it into a shop now, to catch any problem before the first ride.
 2. **Wednesday 9 December:** 20 minutes to pick a quiet 15–25 km loop close to home, so the first Saturday starts without a decision.
 3. **Thursday 10 December:** 10 minutes putting Tuesday, Thursday and Saturday in the diary for January, telling someone at home, and asking about one longer Saturday a fortnight from February. That's what would give 100 km a date.
 
@@ -92,3 +92,5 @@ This week:
 1. **Wednesday 3 February:** your hour on the trainer, with a few short harder efforts.
 2. **Thursday 4 February:** 45 minutes outside, easy.
 3. **Saturday 6 February:** 70–80 km with climbs like the route's, eating as you go.
+
+Check in after Saturday's ride: how far you went, how it felt, and anything that hurt or went wrong.
