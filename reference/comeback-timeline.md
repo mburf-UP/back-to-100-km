@@ -21,7 +21,7 @@ Around the long ride are shorter weekday rides (next section). Cycling UK states
 
 Its 100-mile guide builds the long ride "by five-10 miles each week", which is about the same step as the ladder above.
 
-Sources: cyclinguk.org/article/10-week-training-plan-100km-ride, and its PDF; cyclinguk.org/cycle/training-100-mile-ride. Read 5 December 2026.
+Sources: cyclinguk.org/article/10-week-training-plan-100km-ride, and its PDF (quotes are from the February 2025 version, cyclinguk.org/sites/default/files/document/2025-02/your-10-week-training-plan-for-a-100km-ride.pdf); cyclinguk.org/cycle/training-100-mile-ride. Read 5 December 2026.
 
 ## The weekday rides (Cycling UK)
 
